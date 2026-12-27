@@ -57,7 +57,7 @@ body{overflow:hidden;overscroll-behavior:none;min-height:0}
 .icon-btn{padding:8px;border-radius:8px;color:var(--muted);display:inline-flex;transition:background .15s,color .15s}
 .icon-btn:hover{color:var(--ink);background:var(--surface-subtle)}
 .wide-only{display:none}.narrow-only{display:inline-flex}
-@media (min-width:720px) and (min-height:520px){.tabs{display:flex}.wide-only{display:inline-flex}.narrow-only{display:none}.brand{font-size:20px}.nav{padding-top:calc(8px + env(safe-area-inset-top,0px));padding-bottom:8px}}
+@media (min-width:820px) and (min-height:520px){.tabs{display:flex}.wide-only{display:inline-flex}.narrow-only{display:none}.brand{font-size:20px}.nav{padding-top:calc(8px + env(safe-area-inset-top,0px));padding-bottom:8px}}
 @media (max-height:520px){.nav{padding-top:calc(3px + env(safe-area-inset-top,0px));padding-bottom:3px}.brand{font-size:15px}.icon-btn{padding:6px}}
 @media (max-width:350px){.badge{display:none}}
 .menu-scrim{position:fixed;inset:0;z-index:40}
@@ -346,6 +346,62 @@ noscript{display:block;padding:24px;text-align:center}
 .best .lbl{font-size:10px;white-space:nowrap}
 @media (max-width:380px){.sizes button{padding:3px 6px}.sizes{gap:2px}}
 
+/* Endless, colour, photo, mega, zoom */
+.lv{font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;white-space:nowrap;background:var(--surface-subtle);border:1px solid var(--grid-line);color:var(--ink)}
+.lv-hard{border-color:#f59e0b}.lv-extreme{border-color:#dc2626}
+.ghost.mini{padding:4px 10px;border-radius:8px;white-space:nowrap}
+.cell.cf{box-shadow:inset 0 0 0 1px rgba(127,127,127,.35)}
+.cclue .cb,.rclue .cb{border-radius:3px;text-align:center;min-width:1.25em;padding:0 .12em}
+.cclue .cb{margin-top:1px;line-height:1.1}
+.swatches{display:flex;gap:6px;justify-content:center;width:100%}
+.swatches button{flex:1;max-width:72px;height:30px;border-radius:8px;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--grid-line-strong);font-size:11px;font-weight:700;text-align:center}
+.swatches button.on{box-shadow:0 0 0 3px var(--ink)}
+.board-area.zoomed{touch-action:none;overflow:auto;justify-content:flex-start;align-items:flex-start;overscroll-behavior:contain}
+.zoomed .board-card{overflow:visible;margin:auto}
+.zoomed .hrow{position:sticky;top:var(--su);z-index:3;background:var(--surface)}
+.zoomed .corner{position:sticky;left:var(--sl);z-index:4}
+.zoomed .rcol{position:sticky;left:var(--sl);z-index:2;background:var(--surface)}
+.zoomed .cell{scroll-margin:calc(var(--ch) + var(--su) + 8px) 8px 8px calc(var(--cw) + var(--sl) + 8px)}
+.sq-btn.on{background:var(--ink);color:var(--paper)}
+.sizes2.wrap{flex-wrap:wrap;font-size:12px}
+.opt .sh{margin-bottom:6px}
+.grow{flex:1;min-width:0}
+.center2{align-items:center}
+.mrow{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+.mbig{position:relative;width:min(100%,56vh);aspect-ratio:1;flex:none;border:1px solid var(--grid-line-strong);border-radius:8px;overflow:hidden;background:var(--paper)}
+.mbig canvas{width:100%;height:100%;display:block}
+.mtiles{position:absolute;inset:0;display:grid}
+.mtiles button{display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:var(--muted)}
+.mtiles button:not(.done):hover{background:var(--cell-hover);color:var(--ink)}
+.mtiles small{font-size:11px}
+.mthumb{width:100%;aspect-ratio:1;border-radius:8px;background:var(--paper);margin-bottom:8px}
+.pwrap{position:relative;display:flex}.pwrap .pcard{flex:1;min-width:0}
+.pdel{position:absolute;top:4px;right:4px;padding:5px;font-size:11px;font-weight:700;background:var(--surface)}
+.addc{align-items:center;justify-content:center;gap:8px;border-style:dashed;min-height:84px}
+.stars{display:inline-flex;gap:1px;color:var(--grid-line-strong)}
+.stars .ic{width:12px;height:12px}.stars .ic.on{color:#f59e0b;fill:#f59e0b}
+.stars.bigs .ic{width:30px;height:30px}
+.xpbar{height:8px;border-radius:99px;background:var(--surface-subtle);overflow:hidden}.xpbar i{display:block;height:100%;background:var(--brand)}
+.achs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ach{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;border:1px solid var(--grid-line);font-size:12px;color:var(--muted)}
+.ach.got{color:var(--ink);background:var(--surface-subtle)}.ach.got .ic{color:#f59e0b}
+.drop{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:40px 24px;border:2px dashed var(--grid-line-strong);border-radius:16px;cursor:pointer;font-size:13px;color:var(--muted)}
+.drop b{font-size:16px;color:var(--ink)}
+.drop input,.filebtn input{position:absolute;width:1px;height:1px;opacity:0}
+.drop:focus-within,.filebtn:focus-within{outline:2px solid var(--accent-ink)}
+.filebtn{position:relative;padding:6px 10px;border-radius:8px;font-weight:600;border:1px solid var(--grid-line);cursor:pointer}
+.phv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.phv figure{margin:0}.phv canvas{width:100%;aspect-ratio:1;border-radius:8px;border:1px solid var(--grid-line);background:var(--paper);display:block}
+.phv figcaption{font-size:11px;color:var(--muted);margin-top:4px;text-align:center}
+#ph-src{cursor:grab;touch-action:none}
+#ph-msg{margin:0}
+.rng{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;padding:4px 0}.rng span{width:70px}.rng input{flex:1;accent-color:var(--brand)}
+.bests{grid-template-columns:repeat(3,1fr)}
+@media (min-width:640px){.bests{grid-template-columns:repeat(6,1fr)}}
+@media (max-width:480px){.titlebar .lv{display:none}.titlebar.en .lv{display:inline}.banner .mono.dim{display:none}.achs{grid-template-columns:1fr}}
+.main:not(.land) .crow{flex-wrap:wrap}
+.ptabs{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;flex:none}.ptab{min-width:0}.ptab>div{min-width:0}.pn{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){.ptabs{grid-template-columns:repeat(2,1fr);gap:2px}.ptab{padding:5px 8px}}
 </style>
 </head>
 <body>
@@ -353,167 +409,188 @@ noscript{display:block;padding:24px;text-align:center}
 <script>
 (function(){
 'use strict';
-/* ===== Solver ===== */
-function blocksOf(clue){return clue.length===1&&clue[0]===0?[]:clue;}
+/* ===== Solver =====
+   Cell values: 0 empty, 2 player's cross, everything else is a colour id (1,3,4,5,6; plain puzzles only use 1).
+   Clue: list of blocks {n:length, c:colour id, h:length hidden}. An empty line has an empty list.
+   While solving, a cell is a bitmask of still possible values (bit 0 = empty, bit id = colour). */
+const COLOR_IDS=[1,3,4,5,6];
+function isFill(v){return v!==0&&v!==2;}
 function lineClues(arr){
-  const clues=[];let run=0;
+  const out=[];let prev=0;
   for(let i=0;i<arr.length;i++){
-    if(arr[i]===1)run++;
-    else if(run>0){clues.push(run);run=0;}
+    const v=isFill(arr[i])?arr[i]:0;
+    if(v){if(v===prev)out[out.length-1].n++;else out.push({n:1,c:v});}
+    prev=v;
   }
-  if(run>0)clues.push(run);
-  return clues.length?clues:[0];
-}
-function cluesFor(sol){
-  const n=sol.length;
-  const rows=sol.map(lineClues);
-  const cols=[];
-  for(let c=0;c<n;c++){
-    const col=[];
-    for(let r=0;r<n;r++)col.push(sol[r][c]);
-    cols.push(lineClues(col));
-  }
-  return {rows,cols};
-}
-function lineSatisfied(filledArr,clue){
-  const got=lineClues(filledArr);
-  if(got.length!==clue.length)return false;
-  for(let i=0;i<got.length;i++)if(got[i]!==clue[i])return false;
-  return true;
-}
-/* cells: -1 unknown, 0 empty, 1 filled. Returns deduced line or null on contradiction. */
-function solveLine(cells,clue){
-  const n=cells.length;
-  const b=blocksOf(clue);
-  const k=b.length;
-  const zeros=[0];
-  for(let i=0;i<n;i++)zeros.push(zeros[i]+(cells[i]===0?1:0));
-  function fits(a,e){return e<=n&&zeros[e]-zeros[a]===0;}
-  const S=[];
-  for(let i=0;i<=n;i++)S.push(new Array(k+1).fill(false));
-  S[n][k]=true;
-  for(let i=n-1;i>=0;i--){
-    for(let j=k;j>=0;j--){
-      let ok=cells[i]!==1&&S[i+1][j];
-      if(!ok&&j<k){
-        const e=i+b[j];
-        if(fits(i,e)){
-          ok=e===n?S[n][j+1]:cells[e]!==1&&S[e+1][j+1];
-        }
-      }
-      S[i][j]=ok;
-    }
-  }
-  if(!S[0][0])return null;
-  const reach=[];
-  for(let i=0;i<=n;i++)reach.push(new Array(k+1).fill(false));
-  reach[0][0]=true;
-  const canF=new Array(n).fill(false);
-  const canE=new Array(n).fill(false);
-  for(let i=0;i<n;i++){
-    for(let j=0;j<=k;j++){
-      if(!reach[i][j])continue;
-      if(cells[i]!==1&&S[i+1][j]){canE[i]=true;reach[i+1][j]=true;}
-      if(j<k){
-        const end=i+b[j];
-        if(!fits(i,end))continue;
-        if(end===n){
-          if(S[n][j+1]){for(let x=i;x<end;x++)canF[x]=true;reach[n][j+1]=true;}
-        }else if(cells[end]!==1&&S[end+1][j+1]){
-          for(let x=i;x<end;x++)canF[x]=true;
-          canE[end]=true;
-          reach[end+1][j+1]=true;
-        }
-      }
-    }
-  }
-  const out=[];
-  for(let i=0;i<n;i++)out.push(canF[i]&&!canE[i]?1:canE[i]&&!canF[i]?0:-1);
   return out;
 }
-function logicSolve(rClues,cClues,n){
-  const g=[];
-  for(let r=0;r<n;r++)g.push(new Array(n).fill(-1));
-  let changed=true,iterations=0;
-  while(changed&&iterations<n*8){
-    changed=false;iterations++;
+function column(g,c){return g.map(row=>row[c]);}
+/* hid: list of 'r3.1' / 'c0.2' = block 1 of row 3 / block 2 of column 0 is shown as "?" */
+function cluesFor(sol,hid){
+  const res={rows:sol.map(lineClues),cols:sol.map((_,c)=>lineClues(column(sol,c)))};
+  (hid||[]).forEach(k=>{
+    const p=k.slice(1).split('.'),line=(k[0]==='r'?res.rows:res.cols)[+p[0]];
+    if(line&&line[+p[1]])line[+p[1]].h=true;
+  });
+  return res;
+}
+function clueText(b){return b.h?'?':String(b.n);}
+function clueItems(clue){return clue.length?clue:[{n:0,c:1}];}
+function hasHidden(clue){return clue.some(b=>b.h);}
+function lineSatisfied(arr,clue){
+  const got=lineClues(arr);
+  return got.length===clue.length&&got.every((g,i)=>g.c===clue[i].c&&(clue[i].h||g.n===clue[i].n));
+}
+/* With hidden lengths a line can match its clue too early, so it only counts as done once every cell is marked. */
+function lineDone(arr,clue){
+  return lineSatisfied(arr,clue)&&(!hasHidden(clue)||arr.every(v=>v!==0));
+}
+/* A clue as a left-to-right automaton: emitted bit, may repeat, may be skipped */
+function automaton(clue){
+  const emit=[1],loop=[1],opt=[1];
+  clue.forEach((b,j)=>{
+    const bit=1<<b.c;
+    if(b.h){emit.push(bit);loop.push(1);opt.push(0);}
+    else for(let i=0;i<b.n;i++){emit.push(bit);loop.push(0);opt.push(0);}
+    emit.push(1);loop.push(1);
+    opt.push(j<clue.length-1&&clue[j+1].c===b.c?0:1);
+  });
+  return {emit,loop,opt,len:emit.length};
+}
+/* Returns the narrowed masks, or null on contradiction */
+function solveMasks(cells,A){
+  const n=cells.length,S=A.len,emit=A.emit,loop=A.loop,opt=A.opt;
+  const f=new Uint8Array(n*S),out=new Array(n).fill(0);
+  if(emit[0]&cells[0])f[0]=1;
+  if(S>1&&(emit[1]&cells[0]))f[1]=1;
+  for(let i=1;i<n;i++){
+    const m=cells[i],a=(i-1)*S,b=i*S,top=Math.min(S,2*i+2);
+    for(let s=0;s<top;s++){
+      if(!(emit[s]&m))continue;
+      if((loop[s]&&f[a+s])||(s>0&&f[a+s-1])||(s>1&&opt[s-1]&&f[a+s-2]))f[b+s]=1;
+    }
+  }
+  let cur=new Uint8Array(S+2),nxt=new Uint8Array(S+2),any=false;
+  const last=(n-1)*S;
+  for(let s=Math.max(0,S-2);s<S;s++)if(f[last+s]){cur[s]=1;out[n-1]|=emit[s];any=true;}
+  if(!any)return null;
+  for(let i=n-2;i>=0;i--){
+    const b=i*S;let m=0;
+    for(let s=0;s<S;s++){
+      const ok=f[b+s]&&((loop[s]&&cur[s])||cur[s+1]||(s+1<S&&opt[s+1]&&cur[s+2]));
+      nxt[s]=ok?1:0;
+      if(ok)m|=emit[s];
+    }
+    out[i]=m;
+    const t=cur;cur=nxt;nxt=t;
+  }
+  return out;
+}
+function maskVal(m){return m&(m-1)?-1:m===1?0:31-Math.clz32(m);}
+function fullMask(clues){
+  let m=1;
+  clues.rows.concat(clues.cols).forEach(l=>l.forEach(b=>{m|=1<<b.c;}));
+  return m;
+}
+/* Pure line logic, no guessing. Returns {g:masks, open:[[r,c]..]} or null on contradiction */
+function logicSolve(clues){
+  const n=clues.rows.length,full=fullMask(clues);
+  const g=Array.from({length:n},()=>new Array(n).fill(full));
+  const ra=clues.rows.map(automaton),ca=clues.cols.map(automaton);
+  const dr=new Array(n).fill(true),dc=new Array(n).fill(true);
+  let busy=true;
+  while(busy){
+    busy=false;
     for(let r=0;r<n;r++){
-      const row=solveLine(g[r],rClues[r]);
-      if(!row)return null;
-      for(let c=0;c<n;c++){
-        if(row[c]!==g[r][c]&&row[c]!==-1){g[r][c]=row[c];changed=true;}
-      }
+      if(!dr[r])continue;
+      dr[r]=false;
+      const o=solveMasks(g[r],ra[r]);if(!o)return null;
+      for(let c=0;c<n;c++)if(o[c]!==g[r][c]){g[r][c]=o[c];dc[c]=true;busy=true;}
     }
     for(let c=0;c<n;c++){
-      const col=[];
-      for(let r=0;r<n;r++)col.push(g[r][c]);
-      const res=solveLine(col,cClues[c]);
-      if(!res)return null;
-      for(let r=0;r<n;r++){
-        if(res[r]!==g[r][c]&&res[r]!==-1){g[r][c]=res[r];changed=true;}
-      }
+      if(!dc[c])continue;
+      dc[c]=false;
+      const o=solveMasks(column(g,c),ca[c]);if(!o)return null;
+      for(let r=0;r<n;r++)if(o[r]!==g[r][c]){g[r][c]=o[r];dr[r]=true;busy=true;}
     }
   }
-  return g;
+  const open=[];
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(maskVal(g[r][c])===-1)open.push([r,c]);
+  return {g,open};
 }
-function isUniquelySolvable(sol){
-  const n=sol.length;
-  const clues=cluesFor(sol);
-  const solved=logicSolve(clues.rows,clues.cols,n);
-  if(!solved)return false;
+function isUniquelySolvable(sol,hid){
+  const s=logicSolve(cluesFor(sol,hid));
+  return !!s&&s.open.length===0;
+}
+/* How hard is it? Works all lines in parallel and counts how many rounds of deduction are needed. */
+function difficultyScore(sol,hid){
+  const cl=cluesFor(sol,hid),n=sol.length,full=fullMask(cl);
+  const g=Array.from({length:n},()=>new Array(n).fill(full));
+  const ra=cl.rows.map(automaton),ca=cl.cols.map(automaton);
+  let rounds=0,first=1;
+  for(;;){
+    const rs=g.map((row,r)=>solveMasks(row,ra[r])),cs=ca.map((a,c)=>solveMasks(column(g,c),a));
+    let ch=0,known=0;
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++){
+      const m=g[r][c]&rs[r][c]&cs[c][r];
+      if(m!==g[r][c]){g[r][c]=m;ch++;}
+      if(maskVal(m)!==-1)known++;
+    }
+    if(!ch)break;
+    if(++rounds===1)first=known/(n*n);
+  }
+  return rounds*(2-first)/Math.sqrt(n);
+}
+/* playerState: 0 empty, 2 cross, otherwise colour id */
+function findLogicalHint(player,solution,clues){
+  const n=player.length,full=fullMask(clues);
+  const multi=(full&(full-1)&((full&(full-1))-1))!==0;
   for(let r=0;r<n;r++)for(let c=0;c<n;c++){
-    if(solved[r][c]===-1)return false;
-    if(solved[r][c]!==sol[r][c])return false;
+    const p=player[r][c],s=solution[r][c];
+    if(p!==0&&(p===2?s!==0:s!==p))
+      return {row:r,col:c,target:s||2,reason:`Row ${r+1}, column ${c+1} does not fit. Fix this square before you go on.`};
   }
-  return true;
-}
-/* playerState: 0 empty, 1 filled, 2 flag */
-function findLogicalHint(playerState,solution,rClues,cClues){
-  const n=playerState.length;
-  const known=[];
+  const mask=v=>v===0?full:v===2?1:1<<v;
+  const str=cl=>clueItems(cl).map(clueText).join(', ');
+  const say=(where,cl,cell,v)=>v===0
+    ?`${where} with clue [${str(cl)}] guarantees ${cell} must be empty (X).`
+    :`${where} with clue [${str(cl)}] logically requires ${cell} to be ${multi?'this colour':'filled'}.`;
   for(let r=0;r<n;r++){
-    const row=[];
-    for(let c=0;c<n;c++){
-      const v=playerState[r][c];
-      row.push(v===1?1:v===2?0:-1);
-    }
-    known.push(row);
-  }
-  for(let r=0;r<n;r++){
-    const d=solveLine(known[r],rClues[r]);
+    const d=solveMasks(player[r].map(mask),automaton(clues.rows[r]));
     if(!d)continue;
     for(let c=0;c<n;c++){
-      if(known[r][c]===-1&&d[c]!==-1){
-        const isFill=d[c]===1;
-        const clueStr=rClues[r].join(', ');
-        return {row:r,col:c,target:isFill?1:2,
-          reason:isFill?`Row ${r+1} with clue [${clueStr}] logically requires cell ${c+1} to be filled.`
-                       :`Row ${r+1} with clue [${clueStr}] guarantees cell ${c+1} must be empty (X).`};
-      }
+      const v=maskVal(d[c]);
+      if(player[r][c]===0&&v!==-1)return {row:r,col:c,target:v||2,reason:say('Row '+(r+1),clues.rows[r],'cell '+(c+1),v)};
     }
   }
   for(let c=0;c<n;c++){
-    const col=[];
-    for(let r=0;r<n;r++)col.push(known[r][c]);
-    const d=solveLine(col,cClues[c]);
+    const d=solveMasks(column(player,c).map(mask),automaton(clues.cols[c]));
     if(!d)continue;
     for(let r=0;r<n;r++){
-      if(known[r][c]===-1&&d[r]!==-1){
-        const isFill=d[r]===1;
-        const clueStr=cClues[c].join(', ');
-        return {row:r,col:c,target:isFill?1:2,
-          reason:isFill?`Column ${c+1} with clue [${clueStr}] logically requires row ${r+1} to be filled.`
-                       :`Column ${c+1} with clue [${clueStr}] guarantees row ${r+1} must be empty (X).`};
+      const v=maskVal(d[r]);
+      if(player[r][c]===0&&v!==-1)return {row:r,col:c,target:v||2,reason:say('Column '+(c+1),clues.cols[c],'row '+(r+1),v)};
+    }
+  }
+  /* Colours: a line may only become clear once crossing lines have ruled out some colours */
+  const g=player.map(row=>row.map(mask)),ra=clues.rows.map(automaton),ca=clues.cols.map(automaton);
+  for(let busy=multi;busy;){
+    busy=false;
+    for(let i=0;i<2*n;i++){
+      const row=i<n,k=row?i:i-n,d=solveMasks(row?g[k]:column(g,k),row?ra[k]:ca[k]);
+      if(!d)continue;
+      for(let j=0;j<n;j++){
+        const r=row?k:j,c=row?j:k;
+        if(d[j]===g[r][c])continue;
+        g[r][c]=d[j];busy=true;
+        const v=maskVal(d[j]);
+        if(player[r][c]===0&&v!==-1)return {row:r,col:c,target:v||2,
+          reason:`Row ${r+1}, column ${c+1}: compare which colours its row and its column still allow. Only ${v?'one colour':'empty (X)'} is left.`};
       }
     }
   }
-  for(let r=0;r<n;r++)for(let c=0;c<n;c++){
-    const p=playerState[r][c],s=solution[r][c];
-    if(p===0||(p===1&&s!==1)||(p===2&&s===1)){
-      return {row:r,col:c,target:s===1?1:2,
-        reason:s===1?`Cell at row ${r+1}, column ${c+1} is part of the picture.`
-                    :`Cell at row ${r+1}, column ${c+1} is an empty background space.`};
-    }
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(player[r][c]===0){
+    const s=solution[r][c];
+    return {row:r,col:c,target:s||2,reason:`Row ${r+1}, column ${c+1} is ${s?'part of the picture':'an empty background space'}.`};
   }
   return null;
 }
@@ -651,76 +728,187 @@ function hashStr(str){
   for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}
   return h>>>0;
 }
-function generateBlob(n,rng){
-  const grid=[];
-  for(let r=0;r<n;r++)grid.push(new Array(n).fill(0));
-  const target=Math.round(n*n*(0.42+rng()*0.14));
-  const frontier=new Map();
-  function addFrontier(r,c){
-    [[1,0],[-1,0],[0,1],[0,-1]].forEach(([dr,dc])=>{
-      const nr=r+dr,nc=c+dc;
-      if(nr>=0&&nr<n&&nc>=0&&nc<n&&!grid[nr][nc])frontier.set(nr+','+nc,[nr,nc]);
-    });
-  }
-  const sr=Math.floor(n/2),sc=Math.floor(n/2);
-  grid[sr][sc]=1;
-  let filled=1;
-  addFrontier(sr,sc);
-  while(filled<target&&frontier.size>0){
-    const keys=Array.from(frontier.keys());
-    const pick=keys[Math.floor(rng()*keys.length)];
-    const rc=frontier.get(pick);
-    frontier.delete(pick);
-    if(grid[rc[0]][rc[1]])continue;
-    grid[rc[0]][rc[1]]=1;
-    filled++;
-    addFrontier(rc[0],rc[1]);
-  }
-  return grid;
+/* ===== Generator ===== */
+function neighbours(sol,r,c){
+  const n=sol.length,o=[];
+  if(r>0)o.push(sol[r-1][c]);if(r<n-1)o.push(sol[r+1][c]);
+  if(c>0)o.push(sol[r][c-1]);if(c<n-1)o.push(sol[r][c+1]);
+  return o;
 }
-function repair(sol,n,rng,mirror){
+/* Change as few cells as possible until line logic alone solves the grid.
+   cost(r,c): how much a change at this cell hurts the picture. Returns false if it gives up. */
+function repair(sol,rng,colors,cost){
+  const n=sol.length,used={};
   for(let iter=0;iter<n*n*2;iter++){
-    const cl=cluesFor(sol);
-    const g=logicSolve(cl.rows,cl.cols,n);
-    if(!g)return false;
-    const unknown=[];
-    for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(g[r][c]===-1)unknown.push([r,c]);
-    if(unknown.length===0)return true;
-    const p=unknown[Math.floor(rng()*unknown.length)];
-    const v=sol[p[0]][p[1]]?0:1;
-    sol[p[0]][p[1]]=v;
-    if(mirror)sol[p[0]][n-1-p[1]]=v;
+    const s=logicSolve(cluesFor(sol));
+    if(!s)return false;
+    if(!s.open.length)return true;
+    let best=null,bc=Infinity;
+    const pool=s.open.length>60?Array.from({length:60},()=>s.open[Math.floor(rng()*s.open.length)]):s.open;
+    pool.forEach(([r,c])=>{
+      const w=(cost?cost(r,c):0)+(used[r+','+c]||0)*2+rng()*0.35;
+      if(w<bc){bc=w;best=[r,c];}
+    });
+    const [r,c]=best,old=sol[r][c];
+    let alt=neighbours(sol,r,c).filter(v=>v!==old);
+    if(!alt.length||rng()<0.2)alt=[0].concat(colors).filter(v=>v!==old);
+    sol[r][c]=alt[Math.floor(rng()*alt.length)];
+    used[r+','+c]=(used[r+','+c]||0)+1;
   }
   return false;
 }
-function generateDailyPuzzle(dateKey){
-  const p=dateKey.split('-');
-  const dow=new Date(+p[0],+p[1]-1,+p[2],12).getDay();
-  const n=dow===0||dow===6?15:10;
-  const rng=mulberry32(hashStr(dateKey));
-  let sol=[];
-  for(let attempt=0;attempt<30;attempt++){
-    sol=generateBlob(n,rng);
-    for(let r=0;r<n;r++)for(let c=0;c<n/2;c++)sol[r][n-1-c]=sol[r][c];
-    if(repair(sol,n,rng,true))break;
+function smooth(f){
+  const n=f.length;
+  return f.map((row,r)=>row.map((_,c)=>{
+    let s=0,k=0;
+    for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++){
+      const y=r+a,x=c+b;
+      if(y>=0&&x>=0&&y<n&&x<n){const w=a||b?1:2;s+=w*f[y][x];k+=w;}
+    }
+    return s/k;
+  }));
+}
+function field(n,rng,passes){
+  let f=Array.from({length:n},()=>Array.from({length:n},()=>rng()));
+  for(let i=0;i<passes;i++)f=smooth(f);
+  return f;
+}
+function quantile(f,q){const a=f.flat().sort((x,y)=>x-y);return a[Math.min(a.length-1,Math.floor(a.length*q))];}
+const LEVELS=[
+  {id:'easy',name:'Easy',xp:1},
+  {id:'medium',name:'Medium',xp:1.5},
+  {id:'hard',name:'Hard',xp:2.2},
+  {id:'extreme',name:'Extreme',xp:3.2}
+];
+function levelIndex(id){return Math.max(0,LEVELS.findIndex(l=>l.id===id));}
+function levelFromScore(s){return s<2.6?'easy':s<4?'medium':s<6?'hard':'extreme';}
+const ENDLESS_PALETTES=[
+  ['#e4572e','#17bebb','#f0a202','#6a4c93'],['#d62246','#2a9d8f','#e9a03b','#4361ee'],
+  ['#8338ec','#ff7b00','#06a77d','#d90368'],['#3a86ff','#e63946','#7cb518','#b5651d']
+];
+function rawPattern(n,lv,rng,colors){
+  const multi=colors.length>1,passes=lv===0?2:lv===1||multi?1:0;
+  const f=field(n,rng,passes),t=quantile(f,(lv<2?0.42:0.45)+rng()*0.06);
+  const hue=field(n,rng,multi?4:0),qs=colors.map((_,i)=>quantile(hue,(i+1)/colors.length));
+  const g=f.map((row,r)=>row.map((v,c)=>{
+    if(v<t)return 0;
+    let k=0;while(k<colors.length-1&&hue[r][c]>qs[k])k++;
+    return colors[k];
+  }));
+  if(lv<2&&rng()<0.6)for(let r=0;r<n;r++)for(let c=0;c<n/2;c++)g[r][n-1-c]=g[r][c];
+  return g;
+}
+/* Hide as many clue numbers as line logic can cope with, up to the given share */
+function hideClues(sol,rng,share){
+  const all=[],cl=cluesFor(sol);
+  cl.rows.forEach((l,i)=>l.forEach((_,j)=>all.push('r'+i+'.'+j)));
+  cl.cols.forEach((l,i)=>l.forEach((_,j)=>all.push('c'+i+'.'+j)));
+  for(let i=all.length-1;i>0;i--){const j=Math.floor(rng()*(i+1)),t=all[i];all[i]=all[j];all[j]=t;}
+  const goal=Math.round(all.length*share);
+  let hid=[],i=0,step=Math.max(1,Math.ceil(goal/6)),tries=0;
+  while(hid.length<goal&&i<all.length&&tries++<60){
+    const cand=hid.concat(all.slice(i,i+Math.min(step,goal-hid.length)));
+    if(isUniquelySolvable(sol,cand)){i+=cand.length-hid.length;hid=cand;}
+    else if(step>1)step=Math.ceil(step/2);
+    else i++;
   }
-  if(sol.length===0||!repair(sol,n,rng,false)){
-    for(let attempt=0;attempt<30;attempt++){
-      sol=generateBlob(n,rng);
-      if(repair(sol,n,rng,false))break;
+  return hid;
+}
+/* cfg: {size, level, color, hidden}. Same rng seed gives the same puzzle. */
+function generatePuzzle(cfg,rng){
+  const n=cfg.size,lv=levelIndex(cfg.level),colors=cfg.color?COLOR_IDS.slice(0,lv<2?3:4):[1];
+  const tries=n<=10?60:n<=15?30:n<=20?12:n<=25?5:3;
+  const target=[1.8,3.2,4.9,99][lv];
+  let best=null,bd=Infinity;
+  for(let i=0;i<tries||(!best&&i<tries+40);i++){
+    const sol=rawPattern(n,lv,rng,colors);
+    if(!repair(sol,rng,colors)||!sol.flat().some(isFill))continue;
+    const score=difficultyScore(sol),d=Math.abs(score-target);
+    if(d<bd){bd=d;best=sol;}
+  }
+  const pal={},src=ENDLESS_PALETTES[Math.floor(rng()*ENDLESS_PALETTES.length)];
+  if(cfg.color)colors.forEach((id,i)=>{pal[id]=src[i];});
+  const hid=cfg.hidden?hideClues(best,rng,[0.15,0.22,0.3,0.4][lv]):[];
+  return {size:n,solution:best,palette:cfg.color?pal:null,hid,level:cfg.level,
+    colorMap:best.map(row=>row.map(v=>!v?'transparent':cfg.color?pal[v]:src[0]))};
+}
+/* ===== Colour scenes, drawn from shapes on a 100x100 canvas so they work at any grid size =====
+   e = ellipse cx,cy,rx,ry · r = rect x,y,w,h · p = polygon. Colour 0 erases, 1..5 = palette entry. */
+function inPoly(p,x,y){
+  let hit=false;
+  for(let i=0,j=p.length-2;i<p.length;j=i,i+=2){
+    if((p[i+1]>y)!==(p[j+1]>y)&&x<(p[j]-p[i])*(y-p[i+1])/(p[j+1]-p[i+1])+p[i])hit=!hit;
+  }
+  return hit;
+}
+function drawScene(shapes,n){
+  return Array.from({length:n},(_,r)=>Array.from({length:n},(_,c)=>{
+    const x=(c+0.5)*100/n,y=(r+0.5)*100/n;
+    for(let i=shapes.length-1;i>=0;i--){
+      const s=shapes[i],k=s[1];
+      const hit=s[0]==='e'?((x-s[2])/s[4])**2+((y-s[3])/s[5])**2<=1
+        :s[0]==='r'?x>=s[2]&&x<s[2]+s[4]&&y>=s[3]&&y<s[3]+s[5]:inPoly(s.slice(2),x,y);
+      if(hit)return k?COLOR_IDS[k-1]:0;
+    }
+    return 0;
+  }));
+}
+const COLOR_SCENES=[
+ {name:'Mushroom',size:15,pal:['#d62839','#e0b27a','#8a5a3c','#5a9e4b'],s:[['r',4,0,87,100,13],['p',2,38,48,62,48,67,90,33,90],['r',3,57,55,8,35],['e',1,50,38,44,34],['r',0,0,53,33,20],['r',0,67,53,33,20],['e',2,30,34,7,7],['e',2,55,20,8,7],['e',2,74,38,7,7]]},
+ {name:'Cactus Pot',size:15,pal:['#3f8f4f','#c8643c','#e94f8a','#8f4226'],s:[['r',1,38,14,24,60],['r',1,14,30,12,24],['r',1,14,46,28,10],['r',1,74,22,12,26],['r',1,58,40,28,10],['e',3,50,10,12,8],['r',2,24,68,52,10],['p',4,30,78,70,78,64,100,36,100]]},
+ {name:'Sailboat',size:15,pal:['#e4572e','#8a5a3c','#2f86c1','#f0a202'],s:[['e',4,84,16,12,12],['r',2,46,6,7,68],['p',1,54,8,54,62,90,62],['p',4,44,20,44,62,16,62],['p',2,10,68,92,68,78,84,22,84],['r',3,0,84,100,16]]},
+ {name:'Goldfish',size:20,pal:['#f28123','#d3412a','#2b3a55','#58a4b0'],s:[['p',2,72,50,98,22,90,50,98,78],['e',1,46,50,34,25],['p',2,34,28,62,28,54,12],['p',2,40,72,58,72,52,88],['e',3,27,44,5,6],['r',2,44,36,6,28],['e',4,10,24,5,5],['e',4,16,10,4,4],['e',4,6,38,3.5,3.5]]},
+ {name:'Cupcake',size:20,pal:['#ef6fa0','#c98a4b','#8f5a2b','#d62839','#4aa3a2'],s:[['p',2,20,58,80,58,70,98,30,98],['p',3,34,58,42,58,44,98,38,98],['p',3,58,58,66,58,62,98,56,98],['e',1,50,54,38,12],['e',1,50,40,29,13],['e',1,50,27,18,12],['e',4,50,12,8,8],['r',5,34,38,5,5],['r',5,62,44,5,5],['r',5,50,30,5,5],['r',5,24,52,5,5]]},
+ {name:'Penguin',size:20,pal:['#2b3a55','#f28c28','#8fb8d6','#d62839'],s:[['r',3,0,92,100,8],['e',1,50,52,30,42],['e',0,50,62,19,29],['e',0,41,30,8,9],['e',0,59,30,8,9],['e',1,42,30,3.5,4],['e',1,58,30,3.5,4],['p',2,42,38,58,38,50,48],['r',4,26,46,48,8],['r',4,60,50,9,22],['e',2,36,93,12,5],['e',2,64,93,12,5]]},
+ {name:'Toucan',size:20,pal:['#2b3140','#f28c28','#e63946','#3a9d5d','#8a5a3c'],s:[['r',5,0,82,100,8],['e',1,38,48,24,34],['p',1,20,60,36,70,16,100,6,100],['e',0,50,34,11,14],['e',1,51,30,4.5,4.5],['p',2,56,18,84,20,98,34,96,50,84,38,58,40],['p',3,88,26,98,34,96,50,87,40],['e',3,46,56,8,6],['r',2,36,78,5,8],['r',2,48,78,5,8],['p',4,70,82,96,62,100,76,86,82]]},
+ {name:'Balloon Ride',size:20,pal:['#e63946','#f4a62a','#2a7f9e','#8a5a3c'],s:[['e',1,50,36,36,34],['e',2,50,36,22,34],['e',3,50,36,9,34],['p',1,24,58,76,58,60,76,40,76],['p',2,34,58,66,58,56,76,44,76],['r',4,40,76,3,10],['r',4,57,76,3,10],['r',4,38,84,24,14]]},
+ {name:'Capybara',size:20,pal:['#a9703f','#6e4426','#2b2320','#f28c28','#4c9f50'],s:[['e',1,58,66,38,26],['r',1,28,76,12,20],['r',1,74,76,13,20],['r',2,44,82,9,14],['r',2,62,82,9,14],['p',1,8,30,48,26,54,62,32,68,8,58],['e',2,12,46,8,11],['e',2,44,26,7,8],['e',3,29,38,4,4.5],['e',3,9,42,3,3],['e',4,30,17,10,10],['e',5,35,6,6,4]]},
+ {name:'Parrot',size:25,pal:['#d62839','#2f6fd0','#f4b22a','#2b3140','#8a5a3c'],s:[['r',5,0,78,100,7],['p',1,44,70,60,66,72,100,60,100],['e',1,46,46,22,34],['e',1,42,22,18,18],['e',0,34,22,8,8],['e',4,34,21,3.5,3.5],['p',4,26,18,26,38,14,34,16,22],['p',3,50,34,70,46,68,58,46,48],['p',2,48,46,70,58,70,84,50,66],['r',4,36,75,5,8],['r',4,48,75,5,8]]}
+];
+const MEGA_SCENES=[
+ {id:'onsen',name:'Capybara Onsen',tile:15,k:2,pal:['#a9703f','#5b3a24','#f28c28','#3f9bb5','#8c8f96'],s:[['e',5,8,64,14,10],['e',5,92,64,14,11],['e',5,78,56,10,7],['r',4,0,70,100,30],['e',1,60,64,30,20],['p',1,18,34,52,28,62,72,24,74,16,56],['e',2,20,50,7,10],['e',2,50,28,6,7],['r',2,32,40,10,3.4],['e',3,36,22,9,8],['e',5,36,13,2.5,2.5],['r',4,0,75,100,25],['r',0,8,82,22,2.5],['r',0,48,86,30,2.5],['r',0,24,92,20,2.5],['r',5,70,20,3,8],['r',5,74,10,3,10],['r',5,82,28,3,8],['r',5,86,16,3,12]]},
+ {id:'lighthouse',name:'Stormy Lighthouse',tile:15,k:2,pal:['#d93a3a','#2e4a7d','#f4b22a','#6b6f78','#3f9bb5'],s:[['p',3,52,16,0,4,0,30,52,22],['p',3,52,16,100,6,100,28,52,22],['p',4,20,84,38,68,70,68,90,86],['p',1,42,28,60,28,65,72,37,72],['p',0,41,38,61,38,62,48,40,48],['p',0,39,58,63,58,64,66,38,66],['r',2,37,25,28,4],['r',3,44,13,14,12],['p',2,40,13,62,13,51,3],['r',2,48,62,6,10],['r',5,0,82,100,18],['p',2,0,90,20,86,40,92,60,86,80,92,100,87,100,100,0,100],['e',5,16,96,10,3],['e',5,70,97,14,3]]},
+ {id:'castle',name:'Dragon Castle',tile:15,k:3,pal:['#7d8597','#4a5064','#c8323c','#4c9f50','#f4b22a'],s:[['e',5,84,16,10,10],['e',4,14,96,36,18],['e',4,80,98,44,20],['r',1,22,44,56,42],['r',1,14,34,16,52],['r',1,70,34,16,52],['r',1,40,24,20,40],['p',3,10,34,34,34,22,12],['p',3,66,34,90,34,78,12],['p',3,36,24,64,24,50,3],['r',2,30,42,4,5],['r',2,34,47,32,3],['r',2,66,42,4,5],['e',2,50,70,9,10],['r',2,41,70,18,17],['r',5,49,62,2.4,25],['r',2,19,44,6,9],['r',2,75,44,6,9],['r',2,46,32,8,10],['r',5,19,60,6,8],['r',5,75,60,6,8],['r',5,32,58,5,7],['r',5,63,58,5,7],['p',4,0,90,30,84,70,84,100,90,100,100,0,100],['p',5,42,87,58,87,68,100,34,100]]},
+ {id:'valley',name:'Mountain Valley',tile:15,k:3,pal:['#4d6a8f','#e9853a','#2f7d4f','#8a5a3c','#58a4c4'],s:[['e',2,68,30,14,14],['p',1,0,62,26,16,52,62],['p',1,36,62,66,26,100,62],['p',0,26,16,18,30,23,27,27,32,31,26,34,30],['p',0,66,26,56,38,62,36,67,41,72,35,77,38],['r',3,0,60,100,40],['p',5,58,62,64,62,58,74,74,84,64,100,34,100,50,84,46,74],['r',4,12,72,20,14],['p',2,8,72,36,72,22,60],['r',2,19,77,6,9],['r',4,82,78,4,10],['p',1,74,80,94,80,84,52],['r',4,92,86,3,8],['p',1,86,87,100,87,94,68]]}
+];
+/* seeded per name, so a scene is the same puzzle for everyone and on every visit */
+function fixScene(grid,name,k,grain){
+  const n=grid.length,t=n/k,all=Array.from(new Set(grid.flat().filter(isFill)));
+  if(grain){
+    const rng=mulberry32(hashStr(name)),f=field(n,rng,1),lo=quantile(f,grain),hi=quantile(f,1-grain*0.45);
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++){
+      if(grid[r][c]){if(f[r][c]<lo)grid[r][c]=0;}
+      else if(f[r][c]>hi)grid[r][c]=all[(Math.floor(r/5)+Math.floor(c/5))%all.length];
     }
   }
-  return {id:'daily_'+dateKey,name:'Daily '+dateKey,size:n,solution:sol,colorMap:generateColorMap('daily',sol),dateKey};
+  for(let a=0;a<k;a++)for(let b=0;b<k;b++){
+    const base=grid.slice(a*t,(a+1)*t).map(r=>r.slice(b*t,(b+1)*t));
+    const colors=Array.from(new Set(base.flat().filter(isFill)));
+    let done=null;
+    for(let i=0;i<20&&!done;i++){
+      const sol=base.map(r=>[...r]);
+      if(repair(sol,mulberry32(hashStr(name+a+b)+i),colors.length?colors:all))done=sol;
+    }
+    done=done||base;
+    for(let r=0;r<t;r++)for(let c=0;c<t;c++)grid[a*t+r][b*t+c]=done[r][c];
+  }
+  return grid;
 }
-function getRandomPuzzleBySize(size,excludeId){
-  const pack=PUZZLE_PACKS.find(p=>p.size===size)||PUZZLE_PACKS[0];
-  const cand=pack.puzzles.filter(p=>p.id!==excludeId);
-  return cand.length>0?cand[Math.floor(Math.random()*cand.length)]:pack.puzzles[0];
+/* The week gets harder: Monday is a warm-up, Sunday is the big one */
+const WEEK=[{size:20,level:'extreme',hidden:true},{size:10,level:'easy'},{size:10,level:'medium'},{size:15,level:'medium'},
+  {size:15,level:'hard'},{size:15,level:'hard',color:true},{size:20,level:'hard'}];
+function generateDailyPuzzle(dateKey){
+  const p=dateKey.split('-'),cfg=WEEK[new Date(+p[0],+p[1]-1,+p[2],12).getDay()];
+  return Object.assign(generatePuzzle(cfg,mulberry32(hashStr(dateKey))),{id:'daily_'+dateKey,name:'Daily '+dateKey,dateKey});
 }
-if(typeof module!=='undefined')module.exports={cluesFor,lineSatisfied,solveLine,logicSolve,isUniquelySolvable,findLogicalHint,PUZZLE_PACKS,generateDailyPuzzle,picGrid,PICS_5,PICS_10,PICS_15,PICS_20,PICS_RETRO};
-
 /* ===== Icons (Lucide-style, inline) ===== */
 const ICONS={
+ infinity:'<path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/>',
+ image:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',
+ grid:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/>',
+ zoom:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>',
+ star:'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.800 21 7 14.200l-5-4.900 6.900-1z"/>',
+ lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
  x:'<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
  trophy:'<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',
  flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
@@ -854,9 +1042,13 @@ const THEMES=[
 ];
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
-function emptyStats(){return {solved:0,clean:0,best:{},last:{},dailyHistory:{},packProgress:{},solveLog:[]};}
+function emptyStats(){return {solved:0,clean:0,best:{},last:{},dailyHistory:{},packProgress:{},solveLog:[],xp:0,stars:{},ach:{},cnt:{},mega:{}};}
 function loadStats(){
-  try{const s=JSON.parse(lsGet(KEYS.stats));if(s&&typeof s==='object')return Object.assign(emptyStats(),s);}catch(e){}
+  try{const s=JSON.parse(lsGet(KEYS.stats));if(s&&typeof s==='object'){
+    const st=Object.assign(emptyStats(),s);
+    if(s.xp===undefined)st.xp=Math.round(st.solveLog.reduce((a,l)=>a+l.size*l.size/10*(l.clean?1:0.6),0));
+    return st;
+  }}catch(e){}
   return emptyStats();
 }
 function blank(n){return Array.from({length:n},()=>Array(n).fill(0));}
@@ -881,12 +1073,13 @@ const S={
   stats:loadStats(),
   tab:'play',mode:'free',
   puzzle:null,clues:null,player:null,
-  tool:'fill',paused:false,solved:false,elapsed:0,mistakes:0,lives:3,usedCheck:false,hints:3,
+  tool:'fill',paused:false,solved:false,elapsed:0,mistakes:0,lives:3,usedCheck:false,hints:3,hintsUsed:0,color:1,zoom:false,result:null,
   wrong:new Set(),hintCell:null,hintReason:'',undo:[],redo:[],
-  show:{win:false,packs:false,stats:false,studio:false,settings:false,menu:false,help:false},
+  show:{win:false,packs:false,stats:false,studio:false,settings:false,menu:false,help:false,endless:false},
+  endless:Object.assign({size:15,level:'hard',color:false,hidden:false},lsJson('nonogrid_endless_v1',{})),megaId:null,delId:null,
   packId:'starter',statsTab:'overview',helpTab:'basics',helpTip:false,
   hover:null,cursor:null,stroke:null,confirmNew:false,
-  studio:{size:5,name:'My Creation',grid:blank(5),msg:null}
+  studio:{view:'draw',size:5,name:'My Creation',grid:blank(5),msg:null}
 };
 
 const HELP_KEY='nonogrid_help_seen';
@@ -900,12 +1093,22 @@ function setTheme(id){
 setTheme(S.theme);
 function toggleDark(){setTheme(isDark(S.theme)?pair.light:pair.dark);}
 
-function loadPuzzle(p,mode){
-  S.puzzle=p;S.mode=mode||'free';S.clues=cluesFor(p.solution);
+function colorsOf(p){return COLOR_IDS.filter(id=>p.solution.some(r=>r.includes(id)));}
+function loadPuzzle(p,mode,fresh){
+  persist();
+  if(fresh)dropSave(p.id);
+  S.puzzle=p;S.mode=mode||'free';S.clues=cluesFor(p.solution,p.hid);
   S.player=blank(p.size);
   S.tool='fill';S.paused=false;S.solved=false;S.elapsed=0;S.mistakes=0;S.lives=3;S.usedCheck=false;
   S.hints=S.mode==='zen'?99:3;S.wrong=new Set();S.hintCell=null;S.hintReason='';
   S.undo=[];S.redo=[];S.show.win=false;S.hover=null;S.cursor=null;S.stroke=null;S.confirmNew=false;
+  S.hintsUsed=0;S.result=null;S.zoom=null;S.color=colorsOf(p)[0]||1;
+  const sv=SAVES[p.id];
+  if(sv){
+    S.player=decGrid(sv.player);
+    if(S.mode!=='daily'&&S.mode!=='pack')S.mode=sv.mode;
+    ['elapsed','mistakes','lives','usedCheck','hints','hintsUsed'].forEach(k=>{S[k]=sv[k];});
+  }
 }
 function saveStats(ns){S.stats=ns;lsSet(KEYS.stats,JSON.stringify(ns));}
 
@@ -924,6 +1127,375 @@ function streaks(){
   return {current:(hist[todayKey()]||hist[yk])?run:0,longest};
 }
 
+/* ===== Colour pack, mega pictures, own puzzles ===== */
+function paletteOf(list){const o={};list.forEach((c,i)=>{o[COLOR_IDS[i]]=c;});return o;}
+function mapFrom(grid,pal){return grid.map(row=>row.map(v=>v?pal[v]:'transparent'));}
+PUZZLE_PACKS.push({id:'color',title:'Colour Canvas',subtitle:'Colour pictures with hidden numbers',size:0,icon:'palette',
+  puzzles:COLOR_SCENES.map((d,i)=>{
+    const pal=paletteOf(d.pal),raw=drawScene(d.s,d.size),grid=fixScene(raw.map(r=>[...r]),d.name,1);
+    return {id:'color_'+i,name:d.name,size:d.size,solution:grid,palette:pal,colorMap:mapFrom(grid,pal),
+      hid:hideClues(grid,mulberry32(hashStr(d.name)),0.6),packId:'color'};
+  })});
+const megaCache={};
+function builtinMega(d){
+  if(!megaCache[d.id]){
+    const pal=paletteOf(d.pal),raw=drawScene(d.s,d.tile*d.k);
+    megaCache[d.id]={id:d.id,name:d.name,k:d.k,tile:d.tile,palette:pal,map:mapFrom(raw,pal),share:0.4,
+      grid:fixScene(raw.map(r=>[...r]),d.name,d.k,0.35)};
+  }
+  return megaCache[d.id];
+}
+function findMega(id){
+  const d=MEGA_SCENES.find(x=>x.id===id);
+  return d?builtinMega(d):OWN.find(x=>x.id===id&&x.k>1);
+}
+function cut(g,m,i){
+  const a=Math.floor(i/m.k)*m.tile,b=(i%m.k)*m.tile;
+  return g.slice(a,a+m.tile).map(r=>r.slice(b,b+m.tile));
+}
+function tileDone(m,i){
+  return (S.stats.mega[m.id]||[]).includes(i)||!cut(m.grid,m,i).flat().some(isFill);
+}
+function megaLeft(m){let n=0;for(let i=0;i<m.k*m.k;i++)if(!tileDone(m,i))n++;return n;}
+function tilePuzzle(m,i){
+  const sol=cut(m.grid,m,i).map(r=>[...r]);
+  return {id:'mega_'+m.id+'_'+i,name:m.name+' '+(i+1)+'/'+m.k*m.k,size:m.tile,solution:sol,palette:m.palette,
+    hid:m.share?hideClues(sol,mulberry32(hashStr(m.id+i)),m.share):[],colorMap:cut(m.map,m,i),full:true,mega:{id:m.id,tile:i}};
+}
+function ownPuzzle(o){
+  return {id:o.id,name:o.name,size:o.tile,solution:o.grid,palette:o.palette,hid:o.hid||[],colorMap:o.map,full:true,packId:'own'};
+}
+function levelOf(p){
+  if(!p.level)p.level=levelFromScore(difficultyScore(p.solution,p.hid));
+  return p.level;
+}
+
+/* ===== Compact storage ===== */
+function lsTry(k,v){try{localStorage.setItem(k,v);return true;}catch(e){return false;}}
+function lsJson(k,d){try{return JSON.parse(lsGet(k))||d;}catch(e){return d;}}
+function encGrid(g){return g.map(r=>r.join('')).join('|');}
+function decGrid(s){return s.split('|').map(r=>r.split('').map(Number));}
+function encMap(m){return m.map(r=>r.map(c=>c==='transparent'?'------':c.length===4?c.slice(1).replace(/./g,'$&$&'):c.slice(1)).join('')).join('|');}
+function decMap(s){return s.split('|').map(r=>(r.match(/.{6}/g)||[]).map(c=>c==='------'?'transparent':'#'+c));}
+const OWN=lsJson('nonogrid_own_v1',[]).map(o=>Object.assign(o,{grid:decGrid(o.grid),map:decMap(o.map)}));
+function saveOwn(){return lsTry('nonogrid_own_v1',JSON.stringify(OWN.map(o=>Object.assign({},o,{grid:encGrid(o.grid),map:encMap(o.map)}))));}
+
+/* ===== Games in progress ===== */
+const SAVE_KEY='nonogrid_saves_v1',MAX_SAVES=12;
+const SAVES=lsJson(SAVE_KEY,{});
+function writeSaves(){
+  const ids=Object.keys(SAVES).sort((a,b)=>SAVES[b].ts-SAVES[a].ts);
+  ids.slice(MAX_SAVES).forEach(id=>delete SAVES[id]);
+  lsTry(SAVE_KEY,JSON.stringify(SAVES));
+}
+function persist(){
+  const p=S.puzzle;
+  if(!p||S.solved||(S.mode==='arcade'&&S.lives<=0)||!S.player.some(r=>r.some(Boolean)))return;
+  SAVES[p.id]={ts:Date.now(),mode:S.mode,player:encGrid(S.player),elapsed:S.elapsed,mistakes:S.mistakes,lives:S.lives,
+    usedCheck:S.usedCheck,hints:S.hints,hintsUsed:S.hintsUsed,
+    p:Object.assign({},p,{solution:encGrid(p.solution),colorMap:p.colorMap?encMap(p.colorMap):null})};
+  writeSaves();
+}
+function dropSave(id){if(SAVES[id]){delete SAVES[id];writeSaves();}}
+function savedPuzzle(id){
+  const p=SAVES[id].p;
+  return Object.assign({},p,{solution:decGrid(p.solution),colorMap:p.colorMap?decMap(p.colorMap):null});
+}
+function saveProgress(id){
+  const s=SAVES[id],sol=decGrid(s.p.solution).flat().filter(isFill).length,got=decGrid(s.player).flat().filter(isFill).length;
+  return Math.min(99,Math.round(got/Math.max(1,sol)*100));
+}
+
+/* ===== Stars, XP, achievements ===== */
+const RANKS=['Pixel Pup','Line Reader','Overlap Scout','Grid Walker','Logic Swimmer','Pattern Tamer','Clue Whisperer','Picture Sage','Grand Capybara'];
+function levelNo(xp){return Math.floor(Math.pow(xp/60,1/1.7))+1;}
+function xpFor(level){return Math.ceil(60*Math.pow(level-1,1.7));}
+function rankName(level){return RANKS[Math.min(RANKS.length-1,Math.floor((level-1)/3))];}
+const ACHIEVEMENTS=[
+ ['first','First Picture','Solve a puzzle',s=>s.solved>=1],
+ ['fifty','Half a Hundred','Solve 50 puzzles',s=>s.solved>=50],
+ ['twohundred','Grid Machine','Solve 200 puzzles',s=>s.solved>=200],
+ ['clean25','Clean Hands','25 solves without a single check',s=>s.clean>=25],
+ ['stars20','Stargazer','Earn 3 stars on 20 puzzles',s=>Object.values(s.stars).filter(x=>x===3).length>=20],
+ ['hard10','Tough Cookie','Solve 10 Hard puzzles',s=>(s.cnt.hard||0)>=10],
+ ['extreme1','Into the Deep','Solve an Extreme puzzle',s=>(s.cnt.extreme||0)>=1],
+ ['extreme10','Deep Diver','Solve 10 Extreme puzzles',s=>(s.cnt.extreme||0)>=10],
+ ['big','Big Canvas','Solve a 30×30',s=>(s.cnt.size30||0)>=1],
+ ['color10','Colourful','Solve 10 colour puzzles',s=>(s.cnt.color||0)>=10],
+ ['hidden10','Mind the Gap','Solve 10 puzzles with hidden numbers',s=>(s.cnt.hidden||0)>=10],
+ ['photo','Say Cheese','Solve a puzzle made from a photo',s=>(s.cnt.photo||0)>=1],
+ ['mega','The Whole Picture','Finish a mega picture',s=>(s.cnt.megaDone||0)>=1],
+ ['speed','Quick Fingers','Solve a 10×10 or bigger in under a minute',(s,r)=>r.size>=10&&r.t<60],
+ ['night','Night Owl','Solve a puzzle between midnight and 4 am',(s,r)=>r.hour<4],
+ ['streak7','Full Week','7 day daily streak',()=>streaks().longest>=7]
+];
+function starsFor(){
+  const slips=S.hintsUsed+S.mistakes+(S.usedCheck&&!S.mistakes?1:0);
+  return slips===0?3:slips<=3?2:1;
+}
+function rewardSolve(st){
+  const p=S.puzzle,lv=levelOf(p),stars=starsFor(),before=st.stars[p.id]||0;
+  const known=before>0||(p.packId&&(S.stats.packProgress[p.packId]||[]).includes(p.id)&&S.stats.solved>0);
+  const add=(o,k)=>{o[k]=(o[k]||0)+1;};
+  st.cnt=Object.assign({},st.cnt);st.ach=Object.assign({},st.ach);st.mega=Object.assign({},st.mega);
+  if(!p.id.startsWith('endless_'))st.stars=Object.assign({},st.stars,{[p.id]:Math.max(before,stars)});
+  else if(stars===3)add(st.cnt,'endless3');
+  add(st.cnt,lv);
+  if(p.palette)add(st.cnt,'color');
+  if(p.hid&&p.hid.length)add(st.cnt,'hidden');
+  if(p.size===30)add(st.cnt,'size30');
+  const m=p.mega&&findMega(p.mega.id);
+  if(p.packId==='own'||(m&&!MEGA_SCENES.some(x=>x.id===m.id)))add(st.cnt,'photo');
+  let megaFinished=false;
+  if(m){
+    const had=st.mega[m.id]||[];
+    if(!had.includes(p.mega.tile)){
+      const left=megaLeft(m);
+      st.mega[m.id]=had.concat(p.mega.tile);
+      if(left===1){megaFinished=true;add(st.cnt,'megaDone');}
+    }
+  }
+  let xp=p.size*p.size/10*LEVELS[levelIndex(lv)].xp*(p.palette?1.25:1)*(p.hid&&p.hid.length?1.25:1)*(0.4+0.2*stars);
+  if(known)xp*=0.25;
+  if(p.author==='You')xp=0;
+  if(S.mode==='daily'&&!known)xp+=40;
+  if(megaFinished)xp+=150;
+  xp=Math.round(xp);
+  const oldLevel=levelNo(st.xp);
+  st.xp+=xp;
+  const newLevel=levelNo(st.xp);
+  return {stars,xp,megaFinished,levelUp:newLevel>oldLevel?newLevel:0,ach:[]};
+}
+function awardAchievements(ctx){
+  const st=S.stats,got=ACHIEVEMENTS.filter(a=>!st.ach[a[0]]&&a[3](st,ctx));
+  if(got.length){got.forEach(a=>{st.ach[a[0]]=Date.now();});saveStats(st);}
+  return got.map(a=>a[1]);
+}
+
+/* ===== Endless ===== */
+const ENDLESS_KEY='nonogrid_endless_v1';
+function startEndless(cfg){
+  const seed=Math.floor(Math.random()*4294967296),mode=S.mode==='zen'||S.mode==='arcade'?S.mode:'free';
+  const p=generatePuzzle(cfg,mulberry32(seed));
+  p.id='endless_'+seed.toString(36);p.endless=Object.assign({},cfg);
+  p.name=LEVELS[levelIndex(cfg.level)].name+' '+cfg.size+'×'+cfg.size;
+  loadPuzzle(p,mode);
+}
+function openMegaTile(m,i){loadPuzzle(tilePuzzle(m,i),S.mode==='zen'||S.mode==='arcade'?S.mode:'free');}
+/* ===== Photo to puzzle (runs locally, the image never leaves the browser) ===== */
+const PH={img:null,zoom:1,cx:0.5,cy:0.5,layout:'20x1',color:0,bright:0,detail:40,invert:false,hidden:false,name:'My Photo',res:null,msg:null};
+const LAYOUTS=[['15x1','15×15'],['20x1','20×20'],['25x1','25×25'],['30x1','30×30'],['15x2','Mega 30×30'],['15x3','Mega 45×45'],['20x3','Mega 60×60']];
+function cropRect(){
+  const s=Math.min(PH.img.width,PH.img.height)/PH.zoom;
+  const x=Math.max(0,Math.min(PH.img.width-s,PH.cx*PH.img.width-s/2)),y=Math.max(0,Math.min(PH.img.height-s,PH.cy*PH.img.height-s/2));
+  return {x,y,s};
+}
+function samplePhoto(N){
+  const q=4,cv=document.createElement('canvas');cv.width=cv.height=N*q;
+  const x=cv.getContext('2d',{willReadFrequently:true}),k=cropRect();
+  x.fillStyle='#fff';x.fillRect(0,0,N*q,N*q);x.imageSmoothingQuality='high';
+  x.drawImage(PH.img,k.x,k.y,k.s,k.s,0,0,N*q,N*q);
+  const d=x.getImageData(0,0,N*q,N*q).data;
+  return Array.from({length:N},(_,r)=>Array.from({length:N},(_,c)=>{
+    const a=[0,0,0];
+    for(let i=0;i<q;i++)for(let j=0;j<q;j++){const o=((r*q+i)*N*q+c*q+j)*4;for(let z=0;z<3;z++)a[z]+=d[o+z];}
+    return a.map(v=>v/(q*q));
+  }));
+}
+function hex(c){return '#'+c.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');}
+function monoGrid(px){
+  const N=px.length,raw=px.map(r=>r.map(p=>0.3*p[0]+0.59*p[1]+0.11*p[2]));
+  const lo=quantile(raw,0.02),hi=Math.max(lo+1,quantile(raw,0.98)),L=raw.map(r=>r.map(v=>Math.max(0,Math.min(1,(v-lo)/(hi-lo)))));
+  let thr=0.5;
+  for(let i=0;i<12;i++){
+    const f=L.flat(),a=f.filter(v=>v<thr),b=f.filter(v=>v>=thr),avg=z=>z.length?z.reduce((x,y)=>x+y,0)/z.length:thr;
+    thr=(avg(a)+avg(b))/2;
+  }
+  let local=L;for(let i=0;i<Math.max(3,Math.round(N/6));i++)local=smooth(local);
+  const d=PH.detail/100,T=local.map(r=>r.map(v=>thr*(1-d)+v*d-PH.bright/200));
+  return {grid:L.map((r,y)=>r.map((v,x)=>(v<T[y][x])!==PH.invert?1:0)),cost:(r,c)=>Math.abs(L[r][c]-T[r][c])*6,palette:null};
+}
+function colorGrid(px,k){
+  const N=px.length,flat=px.flat(),rng=mulberry32(7),dist=(a,b)=>(a[0]-b[0])**2*0.6+(a[1]-b[1])**2+(a[2]-b[2])**2*0.5;
+  const cen=[flat[0]];
+  while(cen.length<k+1){
+    const ds=flat.map(p=>Math.min(...cen.map(c=>dist(p,c)))),sum=ds.reduce((a,b)=>a+b,0);
+    let t=rng()*sum,i=0;while(i<ds.length-1&&(t-=ds[i])>0)i++;
+    cen.push(flat[i]);
+  }
+  let who=[];
+  for(let it=0;it<15;it++){
+    who=flat.map(p=>{let b=0,bd=Infinity;cen.forEach((c,i)=>{const v=dist(p,c);if(v<bd){bd=v;b=i;}});return b;});
+    cen.forEach((_,i)=>{const g=flat.filter((_,j)=>who[j]===i);if(g.length)cen[i]=[0,1,2].map(z=>g.reduce((a,p)=>a+p[z],0)/g.length);});
+  }
+  const edge=cen.map(()=>0);
+  for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(!r||!c||r===N-1||c===N-1)edge[who[r*N+c]]++;
+  const bg=edge.indexOf(Math.max(...edge)),pal={},id=[];
+  let n=0;
+  cen.forEach((c,i)=>{
+    if(i===bg){id[i]=0;return;}
+    id[i]=COLOR_IDS[n++];
+    const l=0.3*c[0]+0.59*c[1]+0.11*c[2],f=l>205?205/l:1;
+    pal[id[i]]=hex(c.map(v=>l<40?v+40-l:v*f));
+  });
+  return {grid:px.map((r,y)=>r.map((_,x)=>id[who[y*N+x]])),palette:pal,
+    cost:(r,c)=>{const ds=cen.map(z=>Math.sqrt(dist(px[r][c],z))).sort((a,b)=>a-b);return (ds[1]-ds[0])/15;}};
+}
+function processPhoto(){
+  if(!PH.img)return;
+  const [tile,k]=PH.layout.split('x').map(Number),N=tile*k,px=samplePhoto(N),q=PH.color?colorGrid(px,PH.color):monoGrid(px);
+  const ids=PH.color?COLOR_IDS.slice(0,PH.color):[1],raw=q.grid.map(r=>[...r]);
+  let changed=0,failed=0,score=0,cnt=0;
+  for(let a=0;a<k;a++)for(let b=0;b<k;b++){
+    const m={k,tile},base=cut(q.grid,m,a*k+b);
+    let ok=null;
+    for(let i=0;i<3&&!ok;i++){
+      const t=base.map(r=>[...r]);
+      if(repair(t,mulberry32(11+i),ids,(r,c)=>q.cost(a*tile+r,b*tile+c)))ok=t;
+    }
+    if(!ok){failed++;continue;}
+    score+=difficultyScore(ok);cnt++;
+    ok.forEach((r,y)=>r.forEach((v,x)=>{q.grid[a*tile+y][b*tile+x]=v;if(v!==raw[a*tile+y][b*tile+x])changed++;}));
+  }
+  const fill=q.grid.flat().filter(isFill).length/(N*N);
+  PH.res={grid:q.grid,palette:q.palette,map:px.map(r=>r.map(hex)),tile,k};
+  if(failed)PH.msg={err:true,text:'Too noisy to solve without guessing. Try less detail or another crop.'};
+  else if(fill<0.08||fill>0.95)PH.msg={err:true,text:'Almost '+(fill<0.5?'empty':'full')+'. Adjust brightness or invert.'};
+  else PH.msg={text:'Solvable by logic · '+LEVELS[levelIndex(levelFromScore(score/cnt))].name+' · '+changed+' squares adjusted'};
+}
+let phTimer=0;
+function drawPhoto(){
+  const a=document.getElementById('ph-src'),b=document.getElementById('ph-out');
+  if(!a||!PH.img)return;
+  const k=cropRect(),x=a.getContext('2d');
+  x.clearRect(0,0,a.width,a.height);x.drawImage(PH.img,k.x,k.y,k.s,k.s,0,0,a.width,a.height);
+  if(PH.res)drawGrid(b,PH.res.grid,v=>PH.res.palette?PH.res.palette[v]:cssVar('--ink'),PH.res.k);
+  const m=document.getElementById('ph-msg');
+  if(m&&PH.msg){m.className='smsg '+(PH.msg.err?'err':'ok');m.textContent=PH.msg.text;}
+  const go=$app.querySelector('[data-a="ph-play"]');
+  if(go)go.disabled=!PH.res||!!(PH.msg&&PH.msg.err);
+}
+function cssVar(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
+function drawGrid(cv,grid,colorOf,k){
+  const N=grid.length,x=cv.getContext('2d'),s=cv.width/N;
+  x.clearRect(0,0,cv.width,cv.height);
+  grid.forEach((row,r)=>row.forEach((v,c)=>{
+    if(!v||v==='transparent')return;
+    const x0=Math.round(c*s),y0=Math.round(r*s);
+    x.fillStyle=colorOf(v);x.fillRect(x0,y0,Math.round((c+1)*s)-x0,Math.round((r+1)*s)-y0);
+  }));
+  if(k>1){
+    x.strokeStyle=cssVar('--accent');x.lineWidth=2;
+    for(let i=1;i<k;i++){const p=cv.width*i/k;x.beginPath();x.moveTo(p,0);x.lineTo(p,cv.height);x.moveTo(0,p);x.lineTo(cv.width,p);x.stroke();}
+  }
+}
+function queuePhoto(){clearTimeout(phTimer);drawPhoto();phTimer=setTimeout(()=>{processPhoto();drawPhoto();},140);}
+function loadPhoto(file){
+  if(!file)return;
+  const url=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{
+    const f=Math.min(1,1200/Math.max(im.naturalWidth,im.naturalHeight)),cv=document.createElement('canvas');
+    cv.width=Math.max(1,Math.round(im.naturalWidth*f));cv.height=Math.max(1,Math.round(im.naturalHeight*f));
+    cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);
+    URL.revokeObjectURL(url);
+    PH.img=cv;PH.zoom=1;PH.cx=PH.cy=0.5;
+    const nm=file.name.replace(/\.[^.]+$/,'').slice(0,24);if(nm)PH.name=nm;
+    processPhoto();render();
+  };
+  im.onerror=()=>{URL.revokeObjectURL(url);PH.msg={err:true,text:'This browser cannot open that image format. Try JPG or PNG.'};render();};
+  im.src=url;
+}
+function playPhoto(){
+  processPhoto();
+  if(!PH.res||PH.msg.err){render();return;}
+  const o={id:'own_'+Date.now().toString(36),name:PH.name.trim()||'My Photo',k:PH.res.k,tile:PH.res.tile,grid:PH.res.grid,map:PH.res.map,palette:PH.res.palette};
+  if(o.k>1)o.share=PH.hidden?0.3:0;
+  else o.hid=PH.hidden?hideClues(o.grid,mulberry32(3),0.3):[];
+  OWN.unshift(o);
+  if(!saveOwn()){OWN.shift();PH.msg={err:true,text:'Browser storage is full. Delete an older photo puzzle under Packs → My Photos.'};render();return;}
+  S.show.studio=false;
+  if(o.k>1){S.packId='mega';S.megaId=o.id;S.show.packs=true;S.tab='packs';freshModal='packs';}
+  else{loadPuzzle(ownPuzzle(o),'pack');S.tab='play';}
+  render();
+}
+function photoHTML(){
+  const range=(k,label,min,max,step)=>'<label class="rng"><span>'+label+'</span><input type="range" data-ph="'+k+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+PH[k]+'"></label>';
+  const opt=(k,v,label)=>'<button data-a="ph-set" data-k="'+k+'" data-v="'+v+'" class="'+(String(PH[k])===String(v)?'on':'')+'">'+label+'</button>';
+  let h='<div class="mbody">';
+  if(!PH.img)h+='<label class="drop">'+ic('image','i20')+'<b>Choose a photo</b><span>Clear shapes on a calm background work best. The image stays on your device.</span><input type="file" id="ph-file" accept="image/*"></label>'+
+    (PH.msg?'<div class="smsg err">'+esc(PH.msg.text)+'</div>':'');
+  else h+='<div class="phv"><figure><canvas id="ph-src" width="300" height="300"></canvas><figcaption>Drag to move the crop</figcaption></figure><figure><canvas id="ph-out" width="300" height="300"></canvas><figcaption>Your puzzle</figcaption></figure></div>'+
+    '<div id="ph-msg" class="smsg"></div>'+
+    '<div class="opt"><h3 class="sh">Size</h3><div class="sizes2 wrap">'+LAYOUTS.map(l=>opt('layout',l[0],l[1])).join('')+'</div></div>'+
+    '<div class="opt"><h3 class="sh">Colours</h3><div class="sizes2 wrap">'+opt('color',0,'Classic')+[2,3,4,5].map(n=>opt('color',n,n+' colours')).join('')+'</div></div>'+
+    '<div>'+range('zoom','Zoom',1,4,0.05)+(PH.color?'':range('bright','Darkness',-60,60,1)+range('detail','Detail',0,90,1))+'</div>'+
+    '<div class="sizes2 wrap">'+(PH.color?'':'<button data-a="ph-flip" data-k="invert" class="'+(PH.invert?'on':'')+'">Invert</button>')+
+    '<button data-a="ph-flip" data-k="hidden" class="'+(PH.hidden?'on':'')+'">Hide some numbers</button>'+
+    '<label class="filebtn">Other photo<input type="file" id="ph-file" accept="image/*"></label></div>';
+  h+='</div>';
+  if(PH.img)h+='<div class="mfoot sbar"><input id="ph-name" type="text" value="'+esc(PH.name)+'" maxlength="24" aria-label="Puzzle name"><button data-a="ph-play" class="primary">'+ic('play','i14 fill')+'<span>Save &amp; play</span></button></div>';
+  return h;
+}
+
+/* ===== Endless, mega and own-puzzle views ===== */
+function levelTag(id){return '<span class="lv lv-'+id+'">'+LEVELS[levelIndex(id)].name+'</span>';}
+function starsHTML(n,cls){return '<span class="stars '+(cls||'')+'" aria-label="'+n+' of 3 stars">'+[1,2,3].map(i=>ic('star',i<=n?'on':'')).join('')+'</span>';}
+function endlessModal(){
+  const e=S.endless,b=(k,v,label)=>'<button data-a="en-set" data-k="'+k+'" data-v="'+v+'" class="'+(e[k]===v?'on':'')+'">'+label+'</button>';
+  const tog=(k,icon,label,sub)=>'<button data-a="en-flip" data-k="'+k+'" class="togrow"><div class="tg-l">'+ic(icon,'i16 accent')+'<div><div>'+label+'</div><div class="tgs">'+sub+'</div></div></div><div class="'+(e[k]?'onl':'offl')+'">'+(e[k]?'ON':'OFF')+'</div></button>';
+  const ids=Object.keys(SAVES).sort((x,y)=>SAVES[y].ts-SAVES[x].ts);
+  return modalShell('endless','Endless',modalHead('Endless',ic('infinity','i20 accent'),'endless')+
+    '<div class="mbody"><div class="opt"><h3 class="sh">Size</h3><div class="sizes2 wrap">'+[10,15,20,25,30].map(s=>b('size',s,s+'×'+s)).join('')+'</div></div>'+
+    '<div class="opt"><h3 class="sh">Difficulty</h3><div class="sizes2 wrap">'+LEVELS.map(l=>b('level',l.id,l.name)).join('')+'</div></div>'+
+    '<div class="col">'+tog('color','palette','Colour','Blocks of different colours may touch')+tog('hidden','help','Hidden numbers','Some clues only show a ?')+'</div>'+
+    '<button data-a="en-start" class="primary block">'+ic('play','i16 fill')+'<span>New puzzle</span></button>'+
+    (ids.length?'<div><h3 class="sh">Continue</h3><div class="log">'+ids.map(id=>{
+      const s=SAVES[id];
+      return '<div class="logrow"><button class="ll grow" data-a="resume" data-v="'+id+'">'+ic('play','i14 accent')+'<div><div class="ln">'+(s.p.packId&&s.p.packId!=='own'?'Mystery '+s.p.size+'×'+s.p.size:esc(s.p.name))+'</div><div class="lm">'+saveProgress(id)+'% · '+fmt(s.elapsed)+'</div></div></button>'+
+        '<button class="icon-btn" data-a="sv-del" data-v="'+id+'" aria-label="Discard this game">'+ic(S.delId===id?'check':'x','i14')+'</button></div>';
+    }).join('')+'</div></div>':'')+'</div>','');
+}
+function megaCard(m){
+  const all=m.k*m.k,left=megaLeft(m);
+  return '<button class="pcard" data-a="mega" data-v="'+m.id+'"><canvas class="mthumb" data-mega="'+m.id+'" width="180" height="180"></canvas><div class="pcm"><span class="mono dim xs">'+m.k*m.tile+'×'+m.k*m.tile+'</span>'+
+    (left?'<span class="mono dim xs">'+(all-left)+'/'+all+'</span>':'<span class="doneb">'+ic('check','i12')+'</span>')+'</div><div class="pcn">'+(left&&MEGA_SCENES.some(d=>d.id===m.id)?'Mystery Mega':esc(m.name))+'</div></button>';
+}
+function megaView(m){
+  const all=m.k*m.k,left=megaLeft(m);
+  let h='<div class="mbody center2"><div class="mrow"><button data-a="mega" data-v="" class="ghost">All mega pictures</button><b>'+(left?(all-left)+' of '+all+' tiles':esc(m.name))+'</b></div>'+
+    '<div class="mbig"><canvas data-mega="'+m.id+'" width="600" height="600"></canvas><div class="mtiles" style="grid-template-columns:repeat('+m.k+',1fr)">';
+  for(let i=0;i<all;i++){
+    const id='mega_'+m.id+'_'+i,done=tileDone(m,i);
+    h+='<button data-a="tile" data-v="'+i+'" class="'+(done?'done':'')+'" aria-label="Tile '+(i+1)+(done?', solved':'')+'">'+(done?'':'<span>'+(i+1)+'</span>'+(SAVES[id]?'<small>'+saveProgress(id)+'%</small>':''))+'</button>';
+  }
+  return h+'</div></div></div>';
+}
+function delBtn(id){return '<button class="icon-btn pdel" data-a="own-del" data-v="'+id+'" aria-label="Delete this puzzle" title="Delete">'+(S.delId===id?'Delete?':ic('x','i12'))+'</button>';}
+function megaBody(){
+  const m=S.megaId&&findMega(S.megaId);
+  return m?megaView(m):'<div class="pgrid">'+MEGA_SCENES.map(d=>megaCard(builtinMega(d))).join('')+OWN.filter(o=>o.k>1).map(o=>'<div class="pwrap">'+megaCard(o)+delBtn(o.id)+'</div>').join('')+'</div>';
+}
+function ownBody(){
+  const list=OWN.filter(o=>o.k===1);
+  return '<div class="pgrid"><button class="pcard addc" data-a="ph-open">'+ic('image','i20')+'<div class="pcn">New from photo</div></button>'+list.map(o=>
+    '<div class="pwrap"><button class="pcard" data-a="own" data-v="'+o.id+'"><div class="pcm"><span class="mono dim xs">'+o.tile+'×'+o.tile+'</span></div><div class="pcn">'+esc(o.name)+'</div><div class="pcgo">'+starsHTML(S.stats.stars[o.id]||0)+'</div></button>'+delBtn(o.id)+'</div>').join('')+'</div>';
+}
+function drawMegas(){
+  $app.querySelectorAll('canvas[data-mega]').forEach(cv=>{
+    const m=findMega(cv.dataset.mega);if(!m)return;
+    const done=Array.from({length:m.k*m.k},(_,i)=>tileDone(m,i));
+    drawGrid(cv,m.map.map((row,r)=>row.map((c,x)=>done[Math.floor(r/m.tile)*m.k+Math.floor(x/m.tile)]?c:0)),c=>c,megaLeft(m)?m.k:1);
+  });
+}
+function achievementsHTML(){
+  const st=S.stats;
+  return '<div class="achs">'+ACHIEVEMENTS.map(a=>'<div class="ach'+(st.ach[a[0]]?' got':'')+'">'+ic(st.ach[a[0]]?'trophy':'lock','i20')+'<div><div class="ln">'+a[1]+'</div><div class="lm">'+a[2]+'</div></div></div>').join('')+'</div>';
+}
+function rankHTML(){
+  const xp=S.stats.xp,l=levelNo(xp),a=xpFor(l),b=xpFor(l+1);
+  return '<div class="box"><div class="boxh spread"><span>Level '+l+' · '+rankName(l)+'</span><span class="mono dim xs">'+xp+' / '+b+' XP</span></div><div class="xpbar"><i style="width:'+Math.max(2,Math.min(100,(xp-a)/(b-a)*100))+'%"></i></div></div>';
+}
+
 /* ===== Rendering ===== */
 function navHTML(){
   const st=streaks().current;
@@ -936,13 +1508,13 @@ function navHTML(){
   let menu='';
   if(S.show.menu){
     menu='<div class="menu-scrim" data-a="close" data-v="menu"></div><div class="menu-pop" role="menu">'+
-      item('tab','play','sparkles','Play',S.tab==='play')+item('tab','packs','layers','Packs',S.tab==='packs')+
+      item('tab','play','sparkles','Play',S.tab==='play')+item('tab','endless','infinity','Endless',S.tab==='endless')+item('tab','packs','layers','Packs',S.tab==='packs')+
       item('tab','daily','calendar','Daily challenge',S.tab==='daily')+item('tab','studio','brush','Puzzle Studio',S.tab==='studio')+
       '<div class="menu-sep"></div>'+item('open','help','help','How to play')+item('open','stats','chart','Statistics')+item('open','settings','settings','Themes &amp; settings')+'</div>';
   }
   return '<header class="nav">'+
    '<button data-a="tab" data-v="play" class="brand"><span class="dot"></span>NONOGRID<span class="badge">Click-Capybara</span></button>'+
-   '<nav class="tabs">'+tab('play','sparkles','Play')+tab('packs','layers','Packs')+tab('daily','calendar','Daily')+tab('studio','brush','Studio')+'</nav>'+
+   '<nav class="tabs">'+tab('play','sparkles','Play')+tab('endless','infinity','Endless')+tab('packs','layers','Packs')+tab('daily','calendar','Daily')+tab('studio','brush','Studio')+'</nav>'+
    '<div class="navr">'+
     '<button data-a="darkmode" class="icon-btn" aria-label="'+(dark?'Switch to light mode':'Switch to dark mode')+'" title="'+(dark?'Light mode':'Dark mode')+'">'+ic(dark?'sun':'moon','i16')+'</button>'+
     '<button data-a="sound" class="icon-btn" aria-label="'+(S.soundOn?'Mute audio':'Unmute audio')+'" title="'+(S.soundOn?'Sound On':'Sound Muted')+'">'+ic(S.soundOn?'volume':'mute','i16')+'</button>'+
@@ -953,23 +1525,25 @@ function navHTML(){
    '</div>'+menu+'</header>';
 }
 
+function onColor(h){return parseInt(h.slice(1,3),16)*0.3+parseInt(h.slice(3,5),16)*0.59+parseInt(h.slice(5,7),16)*0.11>140?'#111':'#fff';}
 function boardHTML(){
   const n=S.puzzle.size,cl=S.clues;
-  const rowDone=cl.rows.map((c,r)=>lineSatisfied(S.player[r].map(v=>v===1?1:0),c));
-  const colDone=cl.cols.map((c,ci)=>lineSatisfied(S.player.map(row=>row[ci]===1?1:0),c));
+  const rowDone=cl.rows.map((c,r)=>lineDone(S.player[r],c));
+  const colDone=cl.cols.map((c,ci)=>lineDone(column(S.player,ci),c));
   const cols='grid-template-columns:repeat('+n+',var(--cell))';
-  let h='<div class="board-area"><div class="board-card'+(S.paused?' paused':'')+(S.solved?' done':'')+'" style="--n:'+n+'">';
+  const cb=b=>S.puzzle.palette&&b.n?'<span class="cb" style="background:'+S.puzzle.palette[b.c]+';color:'+onColor(S.puzzle.palette[b.c])+'">'+clueText(b)+'</span>':'<span>'+clueText(b)+'</span>';
+  let h='<div class="board-area'+(S.zoom?' zoomed':'')+'"><div class="board-card'+(S.paused?' paused':'')+(S.solved?' done':'')+'" style="--n:'+n+'">';
   h+='<div class="hrow"><div class="corner">'+n+'×'+n+'</div><div class="cgrid" style="'+cols+'">';
   cl.cols.forEach((clue,c)=>{
     const thick=(c+1)%5===0&&c!==n-1;
     h+='<div class="cclue'+(thick?' thick':'')+(colDone[c]?' done':'')+'" data-cc="'+c+'">'+
-      clue.map(x=>'<span>'+x+'</span>').join('')+(colDone[c]?ic('check','i10 ok'):'')+'</div>';
+      clueItems(clue).map(cb).join('')+(colDone[c]?ic('check','i10 ok'):'')+'</div>';
   });
   h+='</div></div><div class="brow"><div class="rcol">';
   cl.rows.forEach((clue,r)=>{
     const thick=(r+1)%5===0&&r!==n-1;
     h+='<div class="rclue'+(thick?' thick':'')+(rowDone[r]?' done':'')+'" data-rr="'+r+'">'+
-      (rowDone[r]?ic('check','i10 ok'):'')+clue.map(x=>'<span>'+x+'</span>').join('')+'</div>';
+      (rowDone[r]?ic('check','i10 ok'):'')+clueItems(clue).map(cb).join('')+'</div>';
   });
   h+='</div><div class="grid-board" style="'+cols+';grid-template-rows:repeat('+n+',var(--cell))">';
   for(let r=0;r<n;r++)for(let c=0;c<n;c++)h+='<div class="cell" data-r="'+r+'" data-c="'+c+'"></div>';
@@ -993,10 +1567,13 @@ function controlsHTML(){
     for(let i=0;i<3;i++)h+=ic('heart','i16 heart'+(i<S.lives?' on':''));
     h+='</div>';
   }
+  if(S.puzzle.size>=15)h+='<button data-a="zoom" class="sq-btn'+(S.zoom?' on':'')+'" aria-pressed="'+S.zoom+'" title="Zoom (move with two fingers or scroll)" aria-label="Zoom board">'+ic('zoom','i16')+'</button>';
   if(m==='zen')h+='<div class="chip muted">'+ic('sparkles','i14 emerald')+'<span>Zen</span></div>';
   else h+='<button data-a="pause" '+(solved?'disabled':'')+' class="timer'+(S.paused?' paused':'')+'" title="'+(S.paused?'Resume Game':'Pause Game')+'">'+
       ic(S.paused?'play':'pause','i14 fill')+'<span data-timer class="mono">'+fmt(S.elapsed)+'</span></button>';
-  h+='</div></div><div class="crow">';
+  h+='</div></div>';
+  if(S.puzzle.palette)h+='<div class="swatches" role="group" aria-label="Colour">'+colorsOf(S.puzzle).map((id,i)=>'<button data-a="color" data-v="'+id+'" aria-label="Colour '+(i+1)+'" aria-pressed="'+(S.color===id)+'" class="'+(S.color===id&&S.tool==='fill'?'on':'')+'" style="background:'+S.puzzle.palette[id]+';color:'+onColor(S.puzzle.palette[id])+'">'+(i+1)+'</button>').join('')+'</div>';
+  h+='<div class="crow">';
   h+='<div class="grp">'+
    '<button data-a="undo" class="sq-btn" '+(!S.undo.length||solved?'disabled':'')+' title="Undo (U / Ctrl+Z)" aria-label="Undo move">'+ic('undo','i16')+'</button>'+
    '<button data-a="redo" class="sq-btn" '+(!S.redo.length||solved?'disabled':'')+' title="Redo (Ctrl+Y)" aria-label="Redo move">'+ic('redo','i16')+'</button>'+
@@ -1014,12 +1591,13 @@ function mainHTML(){
   const p=S.puzzle;
   let h='<main class="main"><div class="stage">'+boardHTML()+'</div><div class="side"><div class="topslot">';
   if(S.mode==='daily'){
-    const done=!!S.stats.dailyHistory[todayKey()];
-    h+='<div class="banner"><div class="bl">'+ic('calendar','i16 accent')+'<b>Daily Challenge</b><span class="mono dim">'+todayKey()+'</span></div><div>'+
+    const done=!!S.stats.dailyHistory[p.dateKey];
+    h+='<div class="banner"><div class="bl">'+ic('calendar','i16 accent')+'<b>Daily</b>'+levelTag(levelOf(p))+'<span class="mono dim">'+p.dateKey+'</span></div><div>'+
       (done?'<span class="tag emerald">'+ic('checkcircle','i14')+'Done</span>':'<span class="tag amber mono">'+ic('flame','i14 fill')+'Streak: '+streaks().current+'</span>')+'</div></div>';
   }else{
-    h+='<div class="titlebar"><div class="tl"><span class="ptitle">'+(S.solved?esc(p.name):'Mystery '+p.size+'×'+p.size)+'</span>'+(p.author?'<span class="dim sm">by '+esc(p.author)+'</span>':'')+'</div>'+
-      '<div class="sizes">'+[5,10,15,20].map(s=>'<button data-a="size" data-v="'+s+'" class="'+(p.size===s&&S.mode==='free'?'on':'')+'">'+s+'×'+s+'</button>').join('')+'</div></div>';
+    const plain=!p.endless&&!p.mega;
+    h+='<div class="titlebar'+(plain?'':' en')+'"><div class="tl"><span class="ptitle">'+(p.endless?p.size+'×'+p.size:S.solved||p.packId==='own'?esc(p.name):p.mega?'Tile '+(p.mega.tile+1):'Mystery '+p.size+'×'+p.size)+'</span>'+levelTag(levelOf(p))+(p.author?'<span class="dim sm">by '+esc(p.author)+'</span>':'')+'</div>'+
+      (p.endless?'<button data-a="tab" data-v="endless" class="ghost mini">Change</button>':p.mega?'<button data-a="mega-open" data-v="'+p.mega.id+'" class="ghost mini">Overview</button>':'<div class="sizes">'+[5,10,15,20].map(s=>'<button data-a="size" data-v="'+s+'" class="'+(p.size===s&&S.mode==='free'?'on':'')+'">'+s+'×'+s+'</button>').join('')+'</div>')+'</div>';
   }
   if(S.helpTip&&!S.hintReason&&!S.solved)h+='<div class="tip-note">'+ic('help','i14 amber')+'<span>New to nonograms?</span><button data-a="open" data-v="help" class="tip-btn">How to play</button><button data-a="tipclose" class="icon-btn tip-x" aria-label="Dismiss">'+ic('x','i14')+'</button></div>';
   if(S.hintReason)h+='<div class="hint-note">'+ic('help','i14 amber')+'<span>'+esc(S.hintReason)+'</span></div>';
@@ -1042,14 +1620,16 @@ function statsModal(){
   const maxT=recent.length?Math.max(...recent.map(s=>s.t)):60;
   const avg=recent.length?Math.round(recent.reduce((a,s)=>a+s.t,0)/recent.length):0;
   let body='';
-  if(S.statsTab==='overview'){
+  if(S.statsTab==='ach')body+=achievementsHTML();
+  else if(S.statsTab==='overview'){
+    body+=rankHTML();
     body+='<div class="tiles">'+
      '<div class="tile"><div class="big mono">'+st.solved+'</div><div class="lbl">Puzzles Solved</div></div>'+
      '<div class="tile"><div class="big mono">'+st.clean+'</div><div class="lbl">Clean Solves</div></div>'+
      '<div class="tile"><div class="big mono amber-t">'+ic('flame','i16 fill')+'<span>'+sk.current+'</span></div><div class="lbl">Daily Streak</div></div>'+
      '<div class="tile"><div class="big mono">'+sk.longest+'</div><div class="lbl">Longest Streak</div></div></div>';
     body+='<div class="box"><div class="boxh">'+ic('clock','i14 dim')+'<span>Personal Best Times</span></div><div class="bests">'+
-      [5,10,15,20].map(s=>'<div class="best"><div class="lbl">'+s+'×'+s+' Grid</div><div class="mono bv">'+(st.best[s]?fmt(st.best[s].t):'—')+'</div></div>').join('')+'</div></div>';
+      [5,10,15,20,25,30].map(s=>'<div class="best"><div class="lbl">'+s+'×'+s+' Grid</div><div class="mono bv">'+(st.best[s]?fmt(st.best[s].t):'—')+'</div></div>').join('')+'</div></div>';
     if(recent.length>=2){
       body+='<div class="box"><div class="boxh spread"><span>Recent Solve Times</span><span class="mono dim xs">Avg: '+fmt(avg)+'</span></div><div class="bars">'+
         recent.map(s=>'<div class="bar-col"><div class="tip mono">'+fmt(s.t)+' ('+s.size+'×'+s.size+')</div><div class="bar'+(s.clean?' clean':'')+'" style="height:'+Math.max(8,s.t/maxT*100)+'%"></div></div>').join('')+
@@ -1065,7 +1645,8 @@ function statsModal(){
   return modalShell('stats','Statistics',
     modalHead('Statistics &amp; History',ic('trophy','i20 accent'),'stats')+
     '<div class="mtabs"><button data-a="statstab" data-v="overview" class="'+(S.statsTab==='overview'?'on':'')+'">Overview</button>'+
-    '<button data-a="statstab" data-v="history" class="'+(S.statsTab==='history'?'on':'')+'">Solve Log ('+st.solveLog.length+')</button></div>'+
+    '<button data-a="statstab" data-v="history" class="'+(S.statsTab==='history'?'on':'')+'">Solve Log ('+st.solveLog.length+')</button>'+
+    '<button data-a="statstab" data-v="ach" class="'+(S.statsTab==='ach'?'on':'')+'">Achievements ('+Object.keys(st.ach).length+'/'+ACHIEVEMENTS.length+')</button></div>'+
     '<div class="mbody">'+body+'</div>','');
 }
 
@@ -1073,16 +1654,17 @@ function packsModal(){
   const done=new Set();
   Object.values(S.stats.packProgress).forEach(ids=>ids.forEach(i=>done.add(i)));
   const pack=PUZZLE_PACKS.find(p=>p.id===S.packId)||PUZZLE_PACKS[0];
-  const color={sparkles:'amber',trees:'emerald',compass:'sky',gamepad2:'purple',trophy:'accent'};
+  const color={sparkles:'amber',trees:'emerald',compass:'sky',gamepad2:'purple',trophy:'accent',palette:'purple'};
   const tabs=PUZZLE_PACKS.map(pk=>{
     const c=pk.puzzles.filter(p=>done.has(p.id)).length;
     return '<button data-a="packtab" data-v="'+pk.id+'" class="ptab'+(pk.id===S.packId?' on':'')+'">'+ic(pk.icon,'i20 '+color[pk.icon])+
      '<div><div class="pn">'+pk.title+'</div><div class="pc mono">'+c+'/'+pk.puzzles.length+'</div></div></button>';
-  }).join('');
+  }).join('')+[['mega','grid','Mega Pictures',MEGA_SCENES.length+OWN.filter(o=>o.k>1).length],['own','image','My Photos',OWN.filter(o=>o.k===1).length]].map(t=>
+    '<button data-a="packtab" data-v="'+t[0]+'" class="ptab'+(S.packId===t[0]?' on':'')+'">'+ic(t[1],'i20 accent')+'<div><div class="pn">'+t[2]+'</div><div class="pc mono">'+t[3]+'</div></div></button>').join('');
   const cards=pack.puzzles.map((p,i)=>'<button class="pcard" data-a="pick" data-v="'+p.id+'"><div class="pcm"><span class="mono dim xs">#'+(i+1)+' · '+p.size+'×'+p.size+'</span>'+
-    (done.has(p.id)?'<span class="doneb">'+ic('check','i12')+'</span>':'')+'</div><div class="pcn">'+esc(p.name)+'</div><div class="pcgo dim xs"><span>Play</span>'+ic('chevronright','i12')+'</div></button>').join('');
+    (done.has(p.id)?'<span class="doneb">'+ic('check','i12')+'</span>':'')+'</div><div class="pcn">'+esc(p.name)+'</div><div class="pcgo dim xs">'+(done.has(p.id)?starsHTML(S.stats.stars[p.id]||0):levelTag(levelOf(p)))+'</div></button>').join('');
   return modalShell('packs','Level Packs',
-    modalHead('Level Packs','<span class="dot"></span>','packs')+'<div class="ptabs">'+tabs+'</div><div class="pgrid">'+cards+'</div>','wide');
+    modalHead('Level Packs','<span class="dot"></span>','packs')+'<div class="ptabs">'+tabs+'</div>'+(S.packId==='mega'?megaBody():S.packId==='own'?ownBody():'<div class="pgrid">'+cards+'</div>'),'wide');
 }
 
 function settingsModal(){
@@ -1109,12 +1691,14 @@ function studioModal(){
   const cs=Math.max(9,Math.min(base,Math.floor(avail/n)));
   const cl=cluesFor(s.grid);
   let h=modalHead('Puzzle Studio','<span class="dot purple"></span>','studio');
+  h+='<div class="mtabs"><button data-a="st-view" data-v="draw" class="'+(s.view==='draw'?'on':'')+'">Draw</button><button data-a="st-view" data-v="photo" class="'+(s.view==='photo'?'on':'')+'">From photo</button></div>';
+  if(s.view==='photo')return modalShell('studio','Puzzle Studio',h+photoHTML(),'wide');
   h+='<div class="sbar"><input id="st-name" type="text" value="'+esc(s.name)+'" placeholder="Puzzle Name" maxlength="24" aria-label="Puzzle name">'+
     '<div class="sizes2">'+[5,10,15,20].map(x=>'<button data-a="st-size" data-v="'+x+'" class="'+(n===x?'on':'')+'">'+x+'×'+x+'</button>').join('')+'</div>'+
     '<button data-a="st-clear" class="clr">'+ic('eraser','i14')+'<span>Clear</span></button></div>';
   h+='<div class="mbody center"><div class="sboard" style="--cs:'+cs+'px"><div class="scc" style="margin-left:calc(48px + 2px);grid-template-columns:repeat('+n+','+cs+'px)">'+
-    cl.cols.map(c=>'<div class="sc">'+c.map(x=>'<span>'+x+'</span>').join('')+'</div>').join('')+'</div>'+
-    '<div class="srow"><div class="src">'+cl.rows.map(r=>'<div class="sr">'+r.map(x=>'<span>'+x+'</span>').join('')+'</div>').join('')+'</div>'+
+    cl.cols.map(c=>'<div class="sc">'+clueItems(c).map(x=>'<span>'+x.n+'</span>').join('')+'</div>').join('')+'</div>'+
+    '<div class="srow"><div class="src">'+cl.rows.map(r=>'<div class="sr">'+clueItems(r).map(x=>'<span>'+x.n+'</span>').join('')+'</div>').join('')+'</div>'+
     '<div class="sgrid" style="grid-template-columns:repeat('+n+','+cs+'px)">';
   let cells='';
   for(let r=0;r<n;r++)for(let c=0;c<n;c++)cells+='<button data-a="st-cell" data-r="'+r+'" data-c="'+c+'" aria-label="Cell '+(r+1)+','+(c+1)+'" class="sx'+(s.grid[r][c]?' on':'')+'"></button>';
@@ -1130,31 +1714,25 @@ function winModal(){
   const p=S.puzzle,st=S.stats,best=st.best[p.size]?st.best[p.size].t:undefined;
   const clean=!S.usedCheck&&S.mistakes===0;
   const newBest=best===undefined||S.elapsed<=best;
+  const res=S.result||{stars:0,xp:0,ach:[]},m=p.mega&&findMega(p.mega.id),b=t=>'<span class="bdg amber">'+ic('trophy','i14')+'<span>'+t+'</span></span>';
   return modalShell('win','Puzzle solved',
    '<div class="win">'+
    '<div class="solved-badge">'+ic('trophy','i16')+'<span>PUZZLE SOLVED</span></div>'+
-   '<h2 class="wtitle">'+esc(p.name)+'</h2>'+
-   '<div class="wcv"><canvas id="win-cv" width="140" height="140"></canvas></div>'+
+   starsHTML(res.stars,'bigs')+'<h2 class="wtitle">'+esc(res.megaFinished?m.name:p.name)+'</h2>'+
+   '<div class="wcv"><canvas id="win-cv" width="420" height="420"></canvas></div>'+
    '<div class="wstats"><div><div class="lbl">Your Time</div><div class="mono wv">'+fmt(S.elapsed)+'</div></div>'+
    '<div><div class="lbl">Best Time</div><div class="mono wv">'+fmt(best||S.elapsed)+'</div></div></div>'+
    '<div class="badges">'+(clean?'<span class="bdg emerald">'+ic('checkcircle','i14')+'<span>Clean Solve (No Checks)</span></span>':'')+
-   (newBest?'<span class="bdg amber">'+ic('sparkles','i14')+'<span>New Personal Best!</span></span>':'')+'</div>'+
-   '<div class="wact"><button data-a="next" class="primary block"><span>Next Puzzle</span>'+ic('arrowright','i16')+'</button>'+
+   (newBest?'<span class="bdg amber">'+ic('sparkles','i14')+'<span>New Personal Best!</span></span>':'')+(res.xp?'<span class="bdg emerald">+'+res.xp+' XP</span>':'')+(res.levelUp?b('Level '+res.levelUp+' · '+rankName(res.levelUp)):'')+res.ach.map(b).join('')+'</div>'+
+   '<div class="wact"><button data-a="next" class="primary block"><span>'+(m?(megaLeft(m)?'Next Tile':'See the Picture'):'Next Puzzle')+'</span>'+ic('arrowright','i16')+'</button>'+
    '<div class="grp full"><button data-a="replay" class="ghost grow">'+ic('refresh','i14')+'<span>Replay</span></button>'+
    '<button data-a="close" data-v="win" class="ghost grow">'+ic('eye','i14')+'<span>View Picture</span></button></div></div></div>','narrow');
 }
 
 function drawWinCanvas(){
-  const cv=document.getElementById('win-cv');if(!cv)return;
-  const ctx=cv.getContext('2d'),p=S.puzzle,n=p.size,px=Math.floor(cv.width/n);
-  ctx.clearRect(0,0,cv.width,cv.height);
-  for(let r=0;r<n;r++)for(let c=0;c<n;c++){
-    if(p.solution[r][c]===1){ctx.fillStyle=p.colorMap?p.colorMap[r][c]:'#1e2a20';}
-    else ctx.fillStyle='rgba(0,0,0,0.04)';
-    ctx.fillRect(c*px,r*px,px-1,px-1);
-  }
+  const cv=document.getElementById('win-cv'),p=S.puzzle;if(!cv)return;
+  drawGrid(cv,p.solution.map((row,r)=>row.map((v,c)=>p.full||v?(p.colorMap?p.colorMap[r][c]:'#1e2a20'):0)),c=>c,1);
 }
-
 
 /* ===== Help ===== */
 const CROSS_SVG='<svg class="flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>';
@@ -1166,9 +1744,9 @@ function hrow(str,clue){
 function hpuzzle(str,name){
   const g=picGrid(str),cl=cluesFor(g),n=g.length,cm=generateColorMap(name,g);
   let h='<div class="hp" style="grid-template-columns:auto repeat('+n+',var(--hs))"><span></span>';
-  cl.cols.forEach(c=>{h+='<span class="hpc mono">'+c.map(x=>'<i>'+x+'</i>').join('')+'</span>';});
+  cl.cols.forEach(c=>{h+='<span class="hpc mono">'+clueItems(c).map(x=>'<i>'+x.n+'</i>').join('')+'</span>';});
   for(let r=0;r<n;r++){
-    h+='<span class="hpr mono">'+cl.rows[r].join(' ')+'</span>';
+    h+='<span class="hpr mono">'+clueItems(cl.rows[r]).map(x=>x.n).join(' ')+'</span>';
     for(let c=0;c<n;c++)h+='<span class="hpx"'+(g[r][c]?' style="background:'+cm[r][c]+'"':'')+'></span>';
   }
   return h+'</div>';
@@ -1227,16 +1805,23 @@ function helpMore(){
 
   '<section class="hsec"><h3>Where to play</h3><dl class="hdl">'+
   '<dt>'+chipi('sparkles','Play')+'</dt><dd>A random puzzle in the size you choose: 5&times;5, 10&times;10, 15&times;15 or 20&times;20. New players should start with 5&times;5.</dd>'+
-  '<dt>'+chipi('layers','Packs')+'</dt><dd>Hand-made puzzle collections, from tiny 5&times;5 pictures up to big 20&times;20 canvases. Solved ones get a tick.</dd>'+
-  '<dt>'+chipi('calendar','Daily')+'</dt><dd>One new puzzle every day, 10&times;10 on weekdays and 15&times;15 on weekends. Solve on consecutive days to build a streak.</dd>'+
-  '<dt>'+chipi('brush','Studio')+'</dt><dd>Draw your own picture. &ldquo;Test Solvability&rdquo; tells you if it can be solved by logic alone. Then play it or copy its code.</dd></dl></section>'+
+  '<dt>'+chipi('infinity','Endless')+'</dt><dd>Fresh puzzles without end, 10&times;10 to 30&times;30 in four difficulties. Every one is checked to be solvable without guessing. Unfinished games are listed there too.</dd>'+
+  '<dt>'+chipi('layers','Packs')+'</dt><dd>Picture collections, including colour pictures and mega pictures made of several tiles.</dd>'+
+  '<dt>'+chipi('calendar','Daily')+'</dt><dd>One new puzzle every day. The week gets harder: an easy 10&times;10 on Monday, colour on Friday, an extreme 20&times;20 with hidden numbers on Sunday. Solve on consecutive days to build a streak.</dd>'+
+  '<dt>'+chipi('brush','Studio')+'</dt><dd>Draw your own picture. &ldquo;Test Solvability&rdquo; tells you if it can be solved by logic alone. Then play it or copy its code. <b>From photo</b> turns any image into a puzzle. It stays on your device.</dd></dl></section>'+
+
+  '<section class="hsec"><h3>Special rules</h3><dl class="hdl">'+
+  '<dt>Colour</dt><dd>Each number has the colour of its block. Blocks of the same colour need a gap, blocks of different colours may touch. Pick a colour below the board or with keys '+kb('1')+' to '+kb('5')+'.</dd>'+
+  '<dt>Hidden ?</dt><dd>A <b>?</b> is a block whose length you have to work out. Such a line only turns grey once every square in it is marked.</dd>'+
+  '<dt>Mega</dt><dd>Solve the tiles one by one to reveal the big picture. Stray squares you fill in are camouflage and vanish in the final picture.</dd>'+
+  '<dt>Stars</dt><dd>3 stars without hints, checks or mistakes, 2 for up to three slips, otherwise 1. Stars, size and difficulty decide how much XP you earn.</dd></dl></section>'+
 
   '<section class="hsec"><h3>Good to know</h3><ul class="hul">'+
   '<li>A <b>clean solve</b> means you finished without pressing Check.</li>'+
   '<li>The '+ic('moon','i14')+' button switches between light and dark. More looks are under Themes &amp; settings.</li>'+
   '<li><b>Auto-cross</b> fills in crosses for you when a line is complete. You can turn it off in the settings.</li>'+
   '<li>After solving, choose <b>View Picture</b> to admire the finished artwork.</li>'+
-  '<li>20&times;20 puzzles are big. On a phone they are more comfortable in landscape mode, or on a tablet or computer.</li>'+
+  '<li>Big puzzles have a '+ic('zoom','i14')+' zoom button. Move the zoomed board with two fingers, or scroll with the mouse.</li>'+
   '<li>Your progress and stats are saved in this browser only. Nothing is sent anywhere. Clearing your browser data resets them.</li></ul></section>';
 }
 
@@ -1255,16 +1840,19 @@ function render(){
   const y=window.scrollY;
   curFresh=freshModal;freshModal=null;
   const sc={};
-  ['.mbody','.pgrid','.ptabs'].forEach(s=>{const e=$app.querySelector(s);if(e)sc[s]=e.scrollTop+','+e.scrollLeft;});
+  ['.mbody','.pgrid','.ptabs','.board-area'].forEach(s=>{const e=$app.querySelector(s);if(e)sc[s]=e.scrollTop+','+e.scrollLeft;});
   $app.innerHTML=navHTML()+mainHTML()+
    '<footer class="foot"><span>Nonogrid by Click-Capybara</span><span aria-hidden="true">·</span><span>Pure Constraint Logic</span><span aria-hidden="true" class="kbd-hint">·</span><span class="kbd-hint">Keyboard: Z = Fill, X = Flag, Arrows = Move</span></footer>'+
-   (S.show.win?winModal():'')+(S.show.packs?packsModal():'')+(S.show.stats?statsModal():'')+(S.show.studio?studioModal():'')+(S.show.settings?settingsModal():'')+(S.show.help?helpModal():'');
+   (S.show.win?winModal():'')+(S.show.packs?packsModal():'')+(S.show.stats?statsModal():'')+(S.show.studio?studioModal():'')+(S.show.endless?endlessModal():'')+(S.show.settings?settingsModal():'')+(S.show.help?helpModal():'');
   fit();
   paintCells();
   if(S.show.win)drawWinCanvas();
+  if(S.show.packs)drawMegas();
+  if(S.show.studio)drawPhoto();
   const tc=document.querySelector('meta[name="theme-color"]');
   if(tc){const sv=getComputedStyle(document.documentElement).getPropertyValue('--surface').trim();if(sv)tc.setAttribute('content',sv);}
   Object.keys(sc).forEach(s=>{const e=$app.querySelector(s);if(e){const p=sc[s].split(',');e.scrollTop=+p[0];e.scrollLeft=+p[1];}});
+  if(S.zoomJump){const a=$app.querySelector('.board-area');a.scrollLeft=S.jump[0];a.scrollTop=S.jump[1];S.zoomJump=false;}
   window.scrollTo(0,y);
 }
 
@@ -1273,7 +1861,7 @@ function render(){
 function clueW(f){
   let m=0;
   S.clues.rows.forEach(cl=>{
-    let w=0;cl.forEach(x=>{w+=String(x).length*f*0.62;});
+    let w=0;const pal=S.puzzle.palette;clueItems(cl).forEach(x=>{const t=clueText(x).length*f*0.62;w+=pal?Math.max(f*1.25,t+f*0.24):t;});
     w+=Math.max(0,cl.length-1)*f*0.35;
     if(w>m)m=w;
   });
@@ -1282,7 +1870,7 @@ function clueW(f){
 function clueH(f){
   let m=0;
   S.clues.cols.forEach(cl=>{if(cl.length>m)m=cl.length;});
-  return m*f*1.15+22;
+  return m*(S.puzzle.palette?f*1.1+1:f*1.15)+22;
 }
 function fit(){
   const main=$app.querySelector('.main');
@@ -1304,11 +1892,22 @@ function fit(){
     cell=next;
     if(settled)break;
   }
-  cell=Math.floor(Math.max(8,Math.min(cell,620/n)));
-  f=Math.max(8,Math.min(20,cell*0.42));
+  cell=Math.floor(Math.max(5,Math.min(cell,(n>20?820:620)/n)));
+  if(S.zoom===null){
+    S.zoom=cell<12&&!S.solved;S.zoomJump=S.zoom;
+    const zb=$app.querySelector('[data-a="zoom"]');
+    if(zb){zb.classList.toggle('on',S.zoom);zb.setAttribute('aria-pressed',S.zoom);}
+  }
+  area.classList.toggle('zoomed',!!S.zoom);
+  if(S.zoom)cell=Math.max(28,Math.round(cell*1.6));
+  f=Math.max(8,Math.min(S.zoom?(W<600?10:15):20,cell*0.42));
   cw=Math.ceil(clueW(f));ch=Math.ceil(clueH(f));
   const st=card.style;
   st.setProperty('--cell',cell+'px');st.setProperty('--cw',cw+'px');st.setProperty('--ch',ch+'px');
+  /* zoomed: at most 42% of the area is kept for the pinned clues, the part next to the board stays visible */
+  const sl=Math.min(0,Math.round(W*0.42-cw)),su=Math.min(0,Math.round(H*0.42-ch));
+  st.setProperty('--sl',sl+'px');st.setProperty('--su',su+'px');
+  S.jump=[-sl,-su];
   st.setProperty('--cf',f.toFixed(1)+'px');st.setProperty('--pad',pad+'px');
   const cardW=cw+n*cell+chrome;
   const top=$app.querySelector('.topslot');
@@ -1345,7 +1944,7 @@ function paintCells(){
       const st=S.stroke,elig=st.action==='set'?(cur===0||(line.length===1&&cur!==st.target)):cur===st.target;
       if(elig)pv=st.action==='set'?st.target:0;
     }
-    const solvedFill=S.solved&&p.solution[r][c]===1;
+    const solvedFill=S.solved&&(isFill(p.solution[r][c])||(p.full&&p.colorMap[r][c]!=='transparent'));
     const key=r+','+c;
     let cls='cell';
     if((c+1)%5===0&&c!==n-1)cls+=' tr';
@@ -1356,8 +1955,9 @@ function paintCells(){
     if(S.wrong.has(key))cls+=' wrong';
     if(S.hintCell&&S.hintCell.row===r&&S.hintCell.col===c)cls+=' hintc';
     if(solvedFill)cls+=' revealed';
+    else if(p.palette&&isFill(pv))cls+=' cf';
     el.className=cls;
-    el.style.backgroundColor=solvedFill?(p.colorMap&&p.colorMap[r][c]!=='transparent'?p.colorMap[r][c]:'var(--ink)'):(pv===1?'var(--ink)':'');
+    el.style.backgroundColor=solvedFill?(p.colorMap&&p.colorMap[r][c]!=='transparent'?p.colorMap[r][c]:'var(--ink)'):(isFill(pv)?(p.palette?p.palette[pv]:'var(--ink)'):'');
     el.style.animationDelay=solvedFill?((r+c)*(n<=5?35:n<=10?20:12))+'ms':'';
     const flag=pv===2&&!S.solved;
     if(flag!==(el.dataset.f==='1')){el.innerHTML=flag?FLAG_SVG:'';el.dataset.f=flag?'1':'0';}
@@ -1375,8 +1975,8 @@ function paintCells(){
 /* ===== Game logic ===== */
 function checkVictory(state){
   const n=S.puzzle.size,cl=S.clues;
-  for(let r=0;r<n;r++)if(!lineSatisfied(state[r].map(v=>v===1?1:0),cl.rows[r]))return false;
-  for(let c=0;c<n;c++)if(!lineSatisfied(state.map(row=>row[c]===1?1:0),cl.cols[c]))return false;
+  for(let r=0;r<n;r++)if(!lineSatisfied(state[r],cl.rows[r]))return false;
+  for(let c=0;c<n;c++)if(!lineSatisfied(column(state,c),cl.cols[c]))return false;
   return true;
 }
 function commitMove(changes){
@@ -1389,25 +1989,26 @@ function commitMove(changes){
   let bad=false;
   changes.forEach(({row,col,next:v})=>{
     next[row][col]=v;
-    if(S.mode==='arcade'&&v===1&&p.solution[row][col]!==1)bad=true;
+    if(S.mode==='arcade'&&isFill(v)&&p.solution[row][col]!==v)bad=true;
   });
   if(bad){
     sfx.heartLost();
     S.lives=Math.max(0,S.lives-1);
     if(S.lives<=0){
+      dropSave(p.id);
       const id=p.id;
-      setTimeout(()=>{alert('Game Over! You ran out of hearts. Try again!');if(S.puzzle.id===id){loadPuzzle(p,'arcade');render();}},300);
+      setTimeout(()=>{alert('Game Over! You ran out of hearts. Try again!');if(S.puzzle.id===id){loadPuzzle(p,'arcade',true);render();}},300);
     }
   }
   if(S.autoX){
     let done=false;
-    const fills=changes.filter(c=>c.next===1);
+    const fills=changes.filter(c=>isFill(c.next));
     new Set(fills.map(c=>c.row)).forEach(r=>{
-      if(lineSatisfied(next[r].map(v=>v===1?1:0),cl.rows[r]))
+      if(!hasHidden(cl.rows[r])&&lineSatisfied(next[r],cl.rows[r]))
         for(let c=0;c<n;c++)if(next[r][c]===0){next[r][c]=2;done=true;}
     });
     new Set(fills.map(c=>c.col)).forEach(c=>{
-      if(lineSatisfied(next.map(row=>row[c]===1?1:0),cl.cols[c]))
+      if(!hasHidden(cl.cols[c])&&lineSatisfied(column(next,c),cl.cols[c]))
         for(let r=0;r<n;r++)if(next[r][c]===0){next[r][c]=2;done=true;}
     });
     if(done)sfx.lineDone();
@@ -1420,30 +2021,36 @@ function commitMove(changes){
     sfx.win();
     const st=S.stats,clean=!S.usedCheck&&S.mistakes===0;
     const isBest=!st.best[n]||S.elapsed<st.best[n].t;
-    saveStats(Object.assign({},st,{
+    dropSave(p.id);
+    const ns=Object.assign({},st,{
       solved:st.solved+1,clean:clean?st.clean+1:st.clean,
       best:Object.assign({},st.best,{[n]:isBest?{t:S.elapsed,clean}:st.best[n]}),
       last:Object.assign({},st.last,{[n]:{t:S.elapsed,clean}}),
-      dailyHistory:S.mode==='daily'?Object.assign({},st.dailyHistory,{[todayKey()]:{t:S.elapsed,clean,mistakes:S.mistakes}}):st.dailyHistory,
+      dailyHistory:S.mode==='daily'&&Date.now()-new Date(p.dateKey+'T00:00')<2*86400000?Object.assign({},st.dailyHistory,{[p.dateKey]:{t:S.elapsed,clean,mistakes:S.mistakes}}):st.dailyHistory,
       packProgress:p.packId?Object.assign({},st.packProgress,{[p.packId]:Array.from(new Set([...(st.packProgress[p.packId]||[]),p.id]))}):st.packProgress,
       solveLog:[...st.solveLog,{t:S.elapsed,clean,mistakes:S.mistakes,timestamp:Date.now(),puzzleId:p.id,puzzleName:p.name,size:n,mode:S.mode}]
-    }));
+    });
+    S.result=rewardSolve(ns);
+    saveStats(ns);
+    S.result.ach=awardAchievements({size:n,t:S.elapsed,hour:new Date().getHours()});
+    S.zoom=false;
     const id=p.id,delay=n<=5?600:n<=10?800:1100;
     setTimeout(()=>{if(S.puzzle.id===id&&S.solved){S.show.win=true;freshModal='win';render();confetti();}},delay);
   }
+  persist();
   render();
 }
 function undo(){
   if(!S.undo.length||S.solved)return;
   S.redo=[...S.redo,S.player.map(r=>[...r])];
   S.player=S.undo[S.undo.length-1];S.undo=S.undo.slice(0,-1);
-  sfx.undo();render();
+  sfx.undo();persist();render();
 }
 function redo(){
   if(!S.redo.length||S.solved)return;
   S.undo=[...S.undo,S.player.map(r=>[...r])];
   S.player=S.redo[S.redo.length-1];S.redo=S.redo.slice(0,-1);
-  sfx.tick();render();
+  sfx.tick();persist();render();
 }
 let confirmTimer=0;
 function pickPuzzle(size,excludeId){
@@ -1455,9 +2062,26 @@ function pickPuzzle(size,excludeId){
   const pool=fresh.length?fresh:(cand.length?cand:pack.puzzles);
   return pool[Math.floor(Math.random()*pool.length)];
 }
+function specialNext(){
+  const p=S.puzzle,m=p.mega&&findMega(p.mega.id);
+  if(p.endless){startEndless(p.endless);return true;}
+  if(m){
+    const all=m.k*m.k;
+    for(let j=1;j<all;j++){
+      const i=(p.mega.tile+j)%all;
+      if(!tileDone(m,i)){openMegaTile(m,i);return true;}
+    }
+  }
+  if(m||p.packId==='own'){
+    S.show.win=false;S.show.packs=true;S.tab='packs';S.packId=m?'mega':'own';S.megaId=m?m.id:null;freshModal='packs';
+    return true;
+  }
+  return false;
+}
 function newPuzzle(){
   const p=S.puzzle;
-  if(S.mode==='pack'&&p.packId){
+  if(specialNext()){sfx.tick();render();return;}
+  if((S.mode==='pack'||p.packId==='color')&&p.packId){
     const pack=PUZZLE_PACKS.find(x=>x.id===p.packId);
     if(pack){
       const i=pack.puzzles.findIndex(x=>x.id===p.id);
@@ -1472,18 +2096,21 @@ function newPuzzle(){
 }
 function nextPuzzle(){
   const p=S.puzzle;
-  if(S.mode==='pack'&&p.packId){
+  if(specialNext()){render();return;}
+  if((S.mode==='pack'||p.packId==='color')&&p.packId){
     const pack=PUZZLE_PACKS.find(x=>x.id===p.packId);
     if(pack){
       const i=pack.puzzles.findIndex(x=>x.id===p.id);
       loadPuzzle(pack.puzzles[(i+1)%pack.puzzles.length],'pack');render();return;
     }
   }
-  loadPuzzle(pickPuzzle(p.size,p.id),S.mode);render();
+  if(S.mode==='daily')S.tab='play';
+  loadPuzzle(pickPuzzle(p.size,p.id),S.mode==='daily'?'free':S.mode);render();
 }
 function closeModal(name){
   S.show[name]=false;
-  if(name==='packs'||name==='studio')S.tab=S.mode==='daily'?'daily':'play';
+  S.delId=null;
+  if(['packs','studio','endless'].includes(name))S.tab=S.mode==='daily'?'daily':S.puzzle.endless?'endless':'play';
   render();
 }
 
@@ -1500,6 +2127,8 @@ $app.addEventListener('click',e=>{
     case 'tab':
       S.tab=v;
       if(v==='packs'){S.show.packs=true;freshModal='packs';}
+      else if(v==='endless'){S.show.endless=true;freshModal='endless';}
+      else if(v==='play'){if(S.mode==='daily'||S.puzzle.endless||S.puzzle.mega)loadPuzzle(pickPuzzle(10),'free');}
       else if(v==='daily'){loadPuzzle(generateDailyPuzzle(todayKey()),'daily');}
       else if(v==='studio'){S.show.studio=true;freshModal='studio';}
       render();break;
@@ -1509,6 +2138,49 @@ $app.addEventListener('click',e=>{
     case 'tipclose':markHelpSeen();render();break;
     case 'close':closeModal(v);break;
     case 'tool':S.tool=v;render();break;
+    case 'color':S.color=+v;S.tool='fill';render();break;
+    case 'zoom':S.zoom=!S.zoom;S.zoomJump=S.zoom;render();break;
+    case 'en-set':S.endless[el.dataset.k]=el.dataset.k==='size'?+v:v;lsSet(ENDLESS_KEY,JSON.stringify(S.endless));render();break;
+    case 'en-flip':S.endless[el.dataset.k]=!S.endless[el.dataset.k];lsSet(ENDLESS_KEY,JSON.stringify(S.endless));render();break;
+    case 'en-start':
+      if(el.disabled)break;
+      el.disabled=true;el.textContent='Creating…';
+      setTimeout(()=>{startEndless(S.endless);S.show.endless=false;S.tab='endless';render();},30);break;
+    case 'resume':{
+      if(!SAVES[v])break;
+      const sp=savedPuzzle(v);
+      loadPuzzle(sp,SAVES[v].mode);S.show.endless=false;S.tab=S.mode==='daily'?'daily':sp.endless?'endless':'play';render();break;}
+    case 'sv-del':
+      if(S.delId!==v){S.delId=v;render();break;}
+      S.delId=null;
+      if(S.puzzle.id===v)loadPuzzle(S.puzzle,S.mode,true);
+      dropSave(v);render();break;
+    case 'mega':S.megaId=v||null;render();break;
+    case 'mega-open':S.packId='mega';S.megaId=v;S.show.packs=true;S.tab='packs';freshModal='packs';render();break;
+    case 'tile':{
+      const m=findMega(S.megaId);
+      if(!m||!cut(m.grid,m,+v).flat().some(isFill))break;
+      openMegaTile(m,+v);S.show.packs=false;S.tab='play';render();break;}
+    case 'own':{
+      const o=OWN.find(x=>x.id===v);
+      if(o){loadPuzzle(ownPuzzle(o),'pack');S.show.packs=false;S.tab='play';render();}
+      break;}
+    case 'own-del':{
+      if(S.delId!==v){S.delId=v;render();break;}
+      const i=OWN.findIndex(x=>x.id===v);
+      S.delId=null;
+      if(i>=0){
+        const here=S.puzzle.id===v||(S.puzzle.mega&&S.puzzle.mega.id===v);
+        OWN.splice(i,1);saveOwn();
+        if(here)loadPuzzle(pickPuzzle(10),'free');
+        Object.keys(SAVES).filter(k=>k===v||k.startsWith('mega_'+v+'_')).forEach(dropSave);
+      }
+      render();break;}
+    case 'ph-open':S.show.packs=false;S.show.studio=true;S.studio.view='photo';S.tab='studio';freshModal='studio';render();break;
+    case 'ph-set':PH[el.dataset.k]=el.dataset.k==='color'?+v:v;processPhoto();render();break;
+    case 'ph-flip':PH[el.dataset.k]=!PH[el.dataset.k];processPhoto();render();break;
+    case 'ph-play':playPhoto();break;
+    case 'st-view':S.studio.view=v;render();break;
     case 'undo':undo();break;
     case 'redo':redo();break;
     case 'pause':if(!S.solved){S.paused=!S.paused;render();}break;
@@ -1529,19 +2201,20 @@ $app.addEventListener('click',e=>{
       const w=new Set();let count=0;
       for(let r=0;r<S.puzzle.size;r++)for(let c=0;c<S.puzzle.size;c++){
         const val=S.player[r][c],sol=S.puzzle.solution[r][c];
-        if((val===1&&sol!==1)||(val===2&&sol===1)){w.add(r+','+c);count++;}
+        if(isFill(val)?sol!==val:val===2&&sol!==0){w.add(r+','+c);count++;}
       }
       S.wrong=w;S.mistakes+=count;
+      persist();
       count===0?sfx.checkClean():sfx.checkBad();
       render();break;}
     case 'hint':{
       if(S.solved||S.hints<=0)break;
-      const h=findLogicalHint(S.player,S.puzzle.solution,S.clues.rows,S.clues.cols);
+      const h=findLogicalHint(S.player,S.puzzle.solution,S.clues);
       if(!h){alert('You have deduced everything possible right now! Check for any conflicts.');break;}
-      S.hintCell=h;S.hintReason=h.reason;S.hints=Math.max(0,S.hints-1);
+      S.hintCell=h;S.hintReason=h.reason;S.hints=Math.max(0,S.hints-1);S.hintsUsed++;persist();
       sfx.hint();render();break;}
     case 'size':loadPuzzle(pickPuzzle(+v),'free');render();break;
-    case 'packtab':S.packId=v;render();break;
+    case 'packtab':S.packId=v;S.megaId=null;S.delId=null;render();break;
     case 'pick':{
       const pz=PUZZLE_PACKS.flatMap(pk=>pk.puzzles).find(x=>x.id===v);
       if(pz){loadPuzzle(pz,'pack');S.show.packs=false;S.tab='play';render();}
@@ -1555,7 +2228,7 @@ $app.addEventListener('click',e=>{
       render();break;
     case 'autox':S.autoX=!S.autoX;lsSet(KEYS.autox,String(S.autoX));render();break;
     case 'next':nextPuzzle();break;
-    case 'replay':loadPuzzle(S.puzzle,S.mode);render();break;
+    case 'replay':loadPuzzle(S.puzzle,S.mode,true);render();break;
     /* Studio */
     case 'st-size':S.studio.size=+v;S.studio.grid=blank(+v);S.studio.msg=null;render();break;
     case 'st-clear':S.studio.grid=blank(S.studio.size);S.studio.msg=null;render();break;
@@ -1581,7 +2254,24 @@ $app.addEventListener('click',e=>{
       S.show.studio=false;S.tab='play';render();break;}
   }
 });
-$app.addEventListener('input',e=>{if(e.target.id==='st-name')S.studio.name=e.target.value;});
+$app.addEventListener('input',e=>{
+  if(e.target.id==='st-name')S.studio.name=e.target.value;
+  if(e.target.id==='ph-name')PH.name=e.target.value;
+  if(e.target.dataset.ph){PH[e.target.dataset.ph]=+e.target.value;queuePhoto();}
+});
+$app.addEventListener('change',e=>{if(e.target.id==='ph-file')loadPhoto(e.target.files[0]);});
+let crop=null;
+$app.addEventListener('pointerdown',e=>{
+  if(e.target.id==='ph-src'){e.preventDefault();crop={id:e.pointerId,x:e.clientX,y:e.clientY,w:e.target.clientWidth};}
+});
+window.addEventListener('pointermove',e=>{
+  if(!crop||e.pointerId!==crop.id||!PH.img)return;
+  const k=cropRect(),f=k.s/crop.w;
+  PH.cx=(Math.max(0,Math.min(PH.img.width-k.s,k.x-(e.clientX-crop.x)*f))+k.s/2)/PH.img.width;
+  PH.cy=(Math.max(0,Math.min(PH.img.height-k.s,k.y-(e.clientY-crop.y)*f))+k.s/2)/PH.img.height;
+  crop.x=e.clientX;crop.y=e.clientY;queuePhoto();
+});
+['pointerup','pointercancel'].forEach(t=>window.addEventListener(t,()=>{crop=null;}));
 $app.addEventListener('contextmenu',e=>{if(e.target.closest('.grid-board'))e.preventDefault();});
 
 /* Board pointer handling (window-level so drags survive re-renders) */
@@ -1592,14 +2282,27 @@ function cellFromPoint(x,y,clamp){
   if(!clamp&&(row<0||col<0||row>=n||col>=n))return null;
   return [Math.max(0,Math.min(n-1,row)),Math.max(0,Math.min(n-1,col))];
 }
+/* Two fingers move the zoomed board instead of drawing */
+const touches=new Map();
 $app.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='touch'&&S.zoom&&e.target.closest('.board-area'))touches.set(e.pointerId,[e.clientX,e.clientY,!e.target.closest('.grid-board')]);
+},true);
+window.addEventListener('pointermove',e=>{
+  const o=touches.get(e.pointerId);if(!o)return;
+  const area=$app.querySelector('.board-area');
+  if((touches.size>1||o[2])&&area){area.scrollLeft-=(e.clientX-o[0])/touches.size;area.scrollTop-=(e.clientY-o[1])/touches.size;}
+  o[0]=e.clientX;o[1]=e.clientY;
+});
+['pointerup','pointercancel'].forEach(t=>window.addEventListener(t,e=>touches.delete(e.pointerId),true));
+$app.addEventListener('pointerdown',e=>{
+  if(touches.size>1){endStroke(false);return;}
   if(!e.target.closest('.grid-board')||S.solved||S.paused)return;
   const cell=cellFromPoint(e.clientX,e.clientY,false);
   if(!cell)return;
   e.preventDefault();
   const [r,c]=cell;
   const right=e.button===2||e.buttons===2;
-  const mode=right?'flag':S.tool,target=mode==='fill'?1:2;
+  const mode=right?'flag':S.tool,target=mode==='fill'?S.color:2;
   S.stroke={mode,target,action:S.player[r][c]===target?'erase':'set',start:[r,c],current:[r,c],pointerId:e.pointerId,lastLen:1};
   S.hover=[r,c];
   sfx.tick();paintCells();
@@ -1630,7 +2333,7 @@ function endStroke(commit){
   S.stroke=null;
   if(commit&&changes.length){
     commitMove(changes);
-    nextVal===0?sfx.erase():nextVal===1?sfx.fill():sfx.flag();
+    nextVal===0?sfx.erase():nextVal===2?sfx.flag():sfx.fill();
   }else paintCells();
 }
 window.addEventListener('pointerup',e=>{if(S.stroke&&e.pointerId===S.stroke.pointerId)endStroke(true);});
@@ -1662,12 +2365,13 @@ window.addEventListener('keydown',e=>{
       if(e.code==='ArrowRight'||e.code==='KeyD')c=Math.min(n-1,c+1);
     }
     S.cursor=[r,c];S.hover=[r,c];sfx.tick();paintCells();
+    if(S.zoom)$app.querySelector('.cell.cur').scrollIntoView({block:'nearest',inline:'nearest'});
   }else if(e.code==='Space'||e.code==='KeyZ'){
     if(!S.cursor)return;
     e.preventDefault();
-    const [r,c]=S.cursor,cur=S.player[r][c],nx=cur===1?0:1;
+    const [r,c]=S.cursor,cur=S.player[r][c],nx=cur===S.color?0:S.color;
     commitMove([{row:r,col:c,prev:cur,next:nx}]);
-    nx===1?sfx.fill():sfx.erase();
+    nx?sfx.fill():sfx.erase();
   }else if(e.code==='KeyX'||e.code==='KeyC'){
     if(!S.cursor)return;
     e.preventDefault();
@@ -1675,18 +2379,24 @@ window.addEventListener('keydown',e=>{
     commitMove([{row:r,col:c,prev:cur,next:nx}]);
     nx===2?sfx.flag():sfx.erase();
   }else if(e.code==='KeyU'){undo();}
+  else if(S.puzzle.palette&&/^[1-5]$/.test(e.key)){const id=colorsOf(S.puzzle)[e.key-1];if(id){S.color=id;S.tool='fill';render();}}
 });
 
 /* Timer — updates the clock text only, so the board is never re-rendered under the player's finger */
 setInterval(()=>{
-  if(S.solved||S.paused||S.mode==='zen')return;
+  if(S.solved||S.paused||S.mode==='zen'||document.hidden||Object.values(S.show).some(Boolean))return;
   S.elapsed++;
   const el=document.querySelector('[data-timer]');
   if(el)el.textContent=fmt(S.elapsed);
 },1000);
 
+window.addEventListener('pagehide',persist);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)persist();});
+
 /* ===== Start ===== */
-loadPuzzle(PUZZLE_PACKS[1].puzzles[0],'free');
+const lastId=Object.keys(SAVES).sort((a,b)=>SAVES[b].ts-SAVES[a].ts)[0];
+if(lastId){loadPuzzle(savedPuzzle(lastId),SAVES[lastId].mode);S.tab=S.mode==='daily'?'daily':S.puzzle.endless?'endless':'play';}
+else loadPuzzle(PUZZLE_PACKS[1].puzzles[0],'free');
 render();
 
 })();
